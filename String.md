@@ -1,0 +1,1 @@
+Rogue strings are always stored as UTF-8.
