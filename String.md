@@ -25,10 +25,10 @@ Sequence      | ASCII       | Description
 \r            | 13          | Carriage Return
 \t            | 9           | Tab
 \v            | 11          | Vertical Tab
-\/            | 47          | Forward Slash
-\?            | 63          | Question Mark
-\'            | 39          | Single Quote
-\\            | 92          | Backslash
+\\/            | 47          | Forward Slash
+\\?            | 63          | Question Mark
+\\'            | 39          | Single Quote
+\\\            | 92          | Backslash
 \\"           | 34          | Double Quote
 \xNN          | 0..255      | 8-bit hexadecimal specification
 \uNNNN        | 0..65535    | 16-bit hexadecimal specification
