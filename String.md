@@ -29,7 +29,7 @@ Sequence      | ASCII       | Description
 \?            | 63          | Question Mark
 \'            | 39          | Single Quote
 \\            | 92          | Backslash
-\"            | 34          | Double Quote
+\\"           | 34          | Double Quote
 \xNN          | 0..255      | 8-bit hexadecimal specification
 \uNNNN        | 0..65535    | 16-bit hexadecimal specification
 \u[N..NNNNNN] | 0..(2^24-1) | 4-bit to 24-bit hexadecimal specification (`\u[41]`, `\u[1f642]`, ...)
