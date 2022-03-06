@@ -14,7 +14,7 @@ Rogue strings are always stored as UTF-8.
 - A `'single-quote literal string'` must have more than one character or else it will be treated as a [Character](Primitives#Character) instead of a `String`.
 - **Verbatim Strings** include everything exactly as typed. Escape characters have no effect.
 
-# Escape Characters
+# Escape Sequences
 Sequence      | ASCII       | Description
 --------------|-------------|------------
 \0            | 0           | Zero / end-of-string (EOS)
