@@ -2,8 +2,15 @@
 
 Link | Description
 -----|-------------
+[Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
+[Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
 [[$include]]   | Includes the specified file as part of the project.
+[Int32](Primitives#Int32) | 32-bit integer (int).
+[Int64](Primitives#Int64) | 64-bit integer (long long int).
+[Logical](Primitives#Logical) | `true` or `false` (boolean).
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
+[Real32](Primitives#Real32) | 32-bit real number (float).
+[Real64](Primitives#Real64) | 64-bit real number (double).
 [[String]]     | Built-in variable type for storing text.
