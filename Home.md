@@ -4,6 +4,7 @@ Link | Description
 -----|-------------
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
 [Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
+[[$define]]    | Define an identifier as an arbitrary expression.
 [[$include]]   | Includes the specified file as part of the project.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
