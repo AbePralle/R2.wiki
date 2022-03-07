@@ -2,7 +2,7 @@
 
 Link | Description
 -----|-------------
-[block] | An independently-scoped block of code.
+[[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
 [Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
 [[$define]]    | Define an identifier as an arbitrary expression.
