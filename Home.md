@@ -12,13 +12,14 @@ Link | Description
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
-[[NATIVE]]     | Begins a native code class section.
+[[NATIVE]]     | Begins a native code [[class]] section.
 [[nativeC]]    | Specifies a native property belonging to a class.
 [[nativeCHeader]] | Arbitrary code written to the generated `.h` file.
 [[nativeCCode]]| Arbitrary code written to the generated `.c` file.
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
+[[PROPERTIES]] | A [[class]] section that declares object properties (instance variables/member variables).
 [Real32](Primitives#Real32) | 32-bit real number (float).
 [Real64](Primitives#Real64) | 64-bit real number (double).
 [[String]]     | Built-in variable type for storing text.
