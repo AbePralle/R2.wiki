@@ -14,9 +14,9 @@ Link | Description
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
 [NATIVE](Native-Code#NATIVE)  | Begins a native code [[class]] section.
-[[nativeC]]    | Specifies a native property belonging to a class.
-[[nativeCHeader]] | Arbitrary code written to the generated `.h` file.
-[[nativeCCode]]| Arbitrary code written to the generated `.c` file.
+[nativeC](Native-Code#nativeC)| Specifies a native property belonging to a class.
+[nativeCHeader](Native-Code#nativeCHeader) | Arbitrary code written to the generated `.h` file.
+[nativeCCode](Native-Code#nativeCCode)     | Arbitrary code written to the generated `.c` file.
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
