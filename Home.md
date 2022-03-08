@@ -13,7 +13,7 @@ Link | Description
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
-[[NATIVE]]     | Begins a native code [[class]] section.
+[NATIVE](Native-Code#NATIVE)  | Begins a native code [[class]] section.
 [[nativeC]]    | Specifies a native property belonging to a class.
 [[nativeCHeader]] | Arbitrary code written to the generated `.h` file.
 [[nativeCCode]]| Arbitrary code written to the generated `.c` file.
