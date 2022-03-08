@@ -15,3 +15,5 @@ When an object is created, all properties that aren't explicitly set to an initi
 
 [Primitive](Primitives) and [compound](Compounds) properties are value types (pass-by-value) embedded in the object while object properties are reference types (pass-by-reference) that link to other objects.
 
+# nativeC
+See [Inline Native](Inline-Native#nativeC) for information on declaring native properties and writing inline native expressions.
