@@ -24,4 +24,5 @@ Link | Description
 [[PROPERTIES]] | A [[class]] section that declares object properties (instance variables/member variables).
 [Real32](Primitives#Real32) | 32-bit real number (float).
 [Real64](Primitives#Real64) | 64-bit real number (double).
+[routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [[String]]     | Built-in variable type for storing text.
