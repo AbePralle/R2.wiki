@@ -68,7 +68,7 @@ If multiple used modules contain the same element name, writing the unqualified 
 
 ## Example
 
-    namespace Alpha
+    module Alpha
 
     routine name->String
       return alpha
@@ -78,7 +78,9 @@ If multiple used modules contain the same element name, writing the unqualified 
       return "alpha"
     endRoutine
 
-    namespace Beta
+    ---------------------
+
+    module Beta
     uses Gamma [export]
     uses Delta
 
@@ -90,15 +92,21 @@ If multiple used modules contain the same element name, writing the unqualified 
       return "beta"
     endRoutine
 
-    namespace Gamma
+    ---------------------
+
+    module Gamma
     routine gamma->String
       return "gamma"
     endRoutine
 
-    namespace Delta
+    ---------------------
+
+    module Delta
     routine delta->String
-      routine "delta"
+      return "delta"
     endRoutine
+
+    ---------------------
 
     module  # back to the default module
     uses Alpha
