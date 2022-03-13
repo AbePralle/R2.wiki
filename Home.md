@@ -14,6 +14,7 @@ Link | Description
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
+[module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
 [NATIVE](Native-Code#NATIVE)  | Begins a native code [[class]] section.
 [nativeC](Native-Code#nativeC)| Specifies a native property belonging to a class.
 [nativeCHeader](Native-Code#nativeCHeader) | Arbitrary code written to the generated `.h` file.
@@ -27,3 +28,4 @@ Link | Description
 [return](Routines)  | Terminates execution of the current method or routine, optionally returning a value.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [[String]]     | Built-in variable type for storing text.
+[uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
