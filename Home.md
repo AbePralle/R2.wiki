@@ -9,6 +9,7 @@ Link | Description
 [[Comments]]   | `# single-line`, `#{...multi-line...}#`, `----...HR comment...`, `====...HR comment...`.
 [[Compounds]]  | Compounds are pass-by-value objects.
 [[$define]]    | Define an identifier as an arbitrary expression.
+[[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
 [[$include]]   | Includes the specified file as part of the project.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
