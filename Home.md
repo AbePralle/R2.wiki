@@ -19,11 +19,13 @@ Link | Description
 [[Compounds]]  | Compounds are pass-by-value objects.
 [[$define]]    | Define an identifier as an arbitrary expression.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
+[GLOBAL METHODS](Methods#Global-Methods) | Begins a [[class]] section containing global methods (AKA static methods).
 [[$include]]   | Includes the specified file as part of the project.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
+[METHODS](Methods#Object-Methods) | Begins a [[class]] section containing object methods.
 [module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
 [NATIVE](Native-Code#NATIVE)  | Begins a native code [[class]] section.
 [native](Native-Code#nativeC)| Specifies a native property belonging to a class.
