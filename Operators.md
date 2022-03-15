@@ -1,0 +1,110 @@
+# Assignment Operators
+
+Operator | Description
+---------|-------------------------
+`=`      | Assign
+`+=`     | Add-and-Assign (`a = a + b` &rarr; `a += b`)
+`-=`     | Subtract-and-Assign
+`*=`     | Multiply-and-Assign
+`/=`     | Divide-and-Assign
+`%=`     | Mod-and-Assign
+`^=`     | Power-and-Assign
+`&=`     | Bitwise-And-and-Assign
+`\|=`    | Bitwise-Or-and-Assign
+`~=`     | Bitwise-Xor-and-Assign
+`:<<:=`  | Left-Bit-Shift-and-Assign (`a = a:<<:1` &rarr; `a :<<:= 1`)
+`:>>:=`  | Right-Bit-Shift-with-Zero-Fill-and-Assign
+`:>>>:=` | Right-Bit-Shift-with-Sign-Extend-and-Assign
+`.=`     | Access-and-Assign (`st = st.leftmost(5)` &rarr; `st .= leftmost(5)`)
+
+# Arithmetic Operators
+
+Operator | Description
+---------|-------------------------
+`+`      | Add
+`-`      | Subtract (binary operator), Negate (unary operator)
+`*`      | Multiply
+`/`      | Divide (integer/integer division gives an integer result; division with one or two real numbers gives a real number result)
+`%`      | Mod AKA Modulo AKA remainder (`18%10` &rarr; `8`, `-18%10` &rarr; `2`)
+`^`      | Power (`2^8` &rarr; `256`)
+
+# Bitwise Operators
+
+Operator | Description
+---------|-------------------------
+`&`      | Bitwise And
+`\|`     | Bitwise Or
+`~`      | Bitwise Xor (Bitwise Exclusive Or)
+`!`      | Bitwise Complement (AKA Bitwise Not; unary operator; `!0` &rarr; `-1`)
+`:<<:`   | Left Bit Shift
+`:>>:`   | Right Bit Shift with Zero Fill
+`:>>>:`  | Right Bit Shift with Sign Extend
+
+# Comparison Operators
+
+Operator | Description
+---------|-------------------------
+`==`     | Equals
+`!=`     | Not Equals (Is Not Equal To)
+`<`      | Less Than
+`<=`     | Less Than or Equal To
+`>`      | Greater Than
+`>=`     | Greater Than or Equal To
+
+# Context Access Operator
+
+Operator | Description
+---------|-------------------------
+`.`      | Access (`obj.property`)
+
+# Expression Grouping Operator
+
+Operator | Description
+---------|-------------------------
+`(...)`  | Parens (AKA Parenthesized Expression; `(5.0/9.0)*(f-32)`)
+
+# Indexed Access Operator
+
+Operator | Description
+---------|-------------------------
+`[...]`  | Indexed Access (AKA Element Access; `list[i] = x`)
+
+# Logical Operators
+
+Operator | Description
+---------|-------------------------
+`and`    | Logical And
+`or`     | Logical Or
+`xor`    | Logical Exclusive Or
+`not`    | Logical Not (unary operator)
+
+# Stepper Operators
+
+Operator | Description
+---------|-------------------------
+`++`     | Increment (`++a` is Pre-increment; `a++` is Post-increment)
+`--`     | Decrement (`--a` is Pre-decrement; `a--` is Post-decrement)
+
+# Operator Precedence
+
+The operators below are listed from lowest to highest precedence.
+
+Operator | Description
+---------|-------------------------
+`=`<br> `+=` `-=`<br> `*=` `/=` `%=` `^=`<br> `&=` `\|=` `~=`<br> `:<<:=` `:>>:=` `:>>>:=`<br> `.=` | Assignment
+`xor`    | Logical Exclusive Or
+`or`     | Logical Or
+`and`    | Logical And
+`==` `!=` `<` `<=` `>` `>=` | Comparison
+`~`      | Bitwise Xor (Bitwise Exclusive Or)
+`\|`     | Bitwise Or
+`&`      | Bitwise And
+`:<<:` `:>>:` `:>>>:` | Bit Shifts
+`+` `-`  | Add and Subtract
+`*` `/` `%` | Multiply, Divide, and Mod
+`^`         | Power
+`!` `not` `-` `++` `--` | Bitwise Complement, Logical Not, Negate, Pre-increment, Pre-decrement (unary prefix operators)
+`++` `--`    | Post-increment, Post-decrement (unary postfix operators)
+`.`, `[...]` | Access and Indexed Access
+`(...)`      | Expression Grouping
+
