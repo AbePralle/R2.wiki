@@ -18,7 +18,10 @@
     name
     name()
     name( arg1, arg2, ... )
+    name( ..., &named_arg, &!named_arg, &named_arg2=value, &=named_arg_3 )
     local result = name(...)
+
+See also: [[Named Arguments]].
 
 # Description
 
