@@ -3,6 +3,7 @@
 Link | Description
 -----|-------------
 `+` `-` `*` `/` `%` `^`                   | [Arithmetic Operators](Operators#Arithmetic-Operators)
+`==` `+=` `-=` `*=` `/=` `%=` `^=`<br>`&=` `\|=` `~=`<br>`:<<:=` `:>>:=` `:>>>:=`<br>`.=` | [Assignment Operators](Operators#Assignment-Operators)
 `&` `\|` `~` `!`<br>`:<<:` `:>>:` `:>>>:` | [Bitwise Operators](Operators#Bitwise-Operators)
 `==` `!=` `<` `<=` `>` `>=`               | [Comparison Operators](Operators#Comparison-Operators)
 `.`                                       | [Context Access Operator](Operators#Context-Access-Operator)
@@ -10,7 +11,6 @@ Link | Description
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
 `and` `or` `xor` `not`                    | [Logical Operators](Operators#Logical-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
-`==` `+=` `-=` `*=` `/=` `%=` `^=`<br>`&=` `\|=` `~=`<br>`:<<:=` `:>>:=` `:>>>:=`<br>`.=` | [Assignment Operators](Operators#Assignment-Operators)
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
 [Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
