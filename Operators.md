@@ -1,3 +1,14 @@
+# Arithmetic Operators
+
+Operator | Description
+---------|-------------------------
+`+`      | Add
+`-`      | Subtract (binary operator), Negate (unary operator)
+`*`      | Multiply
+`/`      | Divide (integer/integer division gives an integer result; division with one or two real numbers gives a real number result)
+`%`      | Mod AKA Modulo AKA remainder (`18%10` &rarr; `8`, `-18%10` &rarr; `2`)
+`^`      | Power (`2^8` &rarr; `256`)
+
 # Assignment Operators
 
 Operator | Description
@@ -16,17 +27,6 @@ Operator | Description
 `:>>:=`  | Right-Bit-Shift-with-Zero-Fill-and-Assign
 `:>>>:=` | Right-Bit-Shift-with-Sign-Extend-and-Assign
 `.=`     | Access-and-Assign (`st = st.leftmost(5)` &rarr; `st .= leftmost(5)`)
-
-# Arithmetic Operators
-
-Operator | Description
----------|-------------------------
-`+`      | Add
-`-`      | Subtract (binary operator), Negate (unary operator)
-`*`      | Multiply
-`/`      | Divide (integer/integer division gives an integer result; division with one or two real numbers gives a real number result)
-`%`      | Mod AKA Modulo AKA remainder (`18%10` &rarr; `8`, `-18%10` &rarr; `2`)
-`^`      | Power (`2^8` &rarr; `256`)
 
 # Bitwise Operators
 
