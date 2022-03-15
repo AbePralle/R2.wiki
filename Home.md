@@ -2,7 +2,7 @@
 
 Link | Description
 -----|-------------
-`+=` `-=` `*=` `/=` `%=` `&=` `\|=` `~=` `:<<:=` `:>>:=` `:>>>:=` `.=` | [[Op-And-Assign Operators]]
+`+=` `-=` `*=` `/=` `%=`<br>`&=` `\|=` `~=`<br>`:<<:=` `:>>:=` `:>>>:=`<br>`.=` | [[Op-And-Assign Operators]]
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
 [Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
