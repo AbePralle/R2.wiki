@@ -5,6 +5,7 @@ Operator | Description
 `*=`     | Multiply-and-Assign
 `\/=`    | Divide-and-Assign
 `%=`     | Mod-and-Assign
+`^=`     | Power-and-Assign
 `&=`     | Bitwise-And-and-Assign
 `\|=`     | Bitwise-Or-and-Assign
 `~=`     | Bitwise-Xor-and-Assign
