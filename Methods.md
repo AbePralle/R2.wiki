@@ -1,3 +1,73 @@
 Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`.
 
 # `METHODS`
+
+## Definition Syntax
+
+    class XYZ
+      PROPERTIES
+        property_name : Type
+
+      METHODS
+        method name( arg1:Type1, arg2=default_value:Type2, property_name )
+        method name( ... )->ReturnType
+        method name( ..., &named_arg, &named_arg2:Type, ... )
+           ...
+           return
+           return result
+
+If a parameter doesn't give a `:Type` and it's not a [Named Argument](Named-Arguments) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
+
+For example, this pattern is common in object-oriented languages:
+
+    method init( x:Int32, y:Int32 )
+      this.x = x
+      this.y = y
+
+An auto-store parameter eliminates the boilerplate and has the same effect as the code above:
+
+    method init( x, y )
+
+## Call Syntax
+
+    obj.m_name
+    obj.m_name()
+    obj.m_name(...)
+    obj.m_name( arg1, arg2, ... )
+    obj.m_name( ..., &named_arg, &!named_arg, &named_arg2=value, &=named_arg_3 )
+    local result = obj.m_name(...)
+
+See also: [[Named Arguments]].
+
+## `this`
+
+A method (AKA *Object Method*) can access any properties or other methods contained within the context of the object the method was called on.
+
+Object methods all have an implicit variable `this` which is a reference to the object context that the method was called on.
+
+# `GLOBAL METHODS`
+
+## Definition Syntax
+
+    class XYZ
+      GLOBAL METHODS
+        method name( arg1:Type1, arg2=default_value:Type2, property_name )
+        method name( ... )->ReturnType
+        method name( ..., &named_arg, &named_arg2:Type, ... )
+           ...
+           return
+           return result
+
+## Call Syntax
+
+    XYZ.m_name
+    XYZ.m_name()
+    XYZ.m_name( arg1, arg2, ... )
+    XYZ.m_name( ..., &named_arg, &!named_arg, &named_arg2=value, &=named_arg_3 )
+    local result = XYZ.m_name(...)
+
+See also: [[Named Arguments]].
+
+## Description
+
+Global methods (AKA *class methods* or *static methods*) are called at the class level instead of the object level like regular object methods. They are called on a class name rather than an object reference.
