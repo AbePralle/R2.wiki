@@ -2,7 +2,7 @@
 
 Link | Description
 -----|-------------
-`+` `-` `*` `/` `^`                       | [Arithmetic Operators](Operators)
+`+` `-` `*` `/` `%` `^`                   | [Arithmetic Operators](Operators)
 `&` `\|` `~` `!`<br>`:<<:` `:>>:` `:>>>:` | [Bitwise Operators](Operators)
 `==` `!=` `<` `<=` `>` `>=`               | [Comparision Operators](Operators)
 `.`                                       | [Context Access Operator](Operators)
