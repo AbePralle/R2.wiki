@@ -6,6 +6,7 @@ Link | Description
 `==` `+=` `-=` `*=` `/=` `%=` `^=`<br>`&=` `\|=` `~=`<br>`:<<:=` `:>>:=` `:>>>:=`<br>`.=` | [Assignment Operators](Operators#Assignment-Operators)
 `&` `\|` `~` `!`<br>`:<<:` `:>>:` `:>>>:` | [Bitwise Operators](Operators#Bitwise-Operators)
 `==` `!=` `<` `<=` `>` `>=`               | [Comparison Operators](Operators#Comparison-Operators)
+`is` `is not`                             | [Reference Comparison Operators](Operators#Comparing-References)
 `.`                                       | [Context Access Operator](Operators#Context-Access-Operator)
 `(...)`                                   | [Expression Grouping Operator](Operators#Expression-Grouping-Operator)
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
@@ -31,6 +32,7 @@ Link | Description
 [native](Native-Code#nativeC)| Specifies a native property belonging to a class.
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
 [nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file.
+[null](Objects-and-References#Literal-Null) | A null object reference.
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
