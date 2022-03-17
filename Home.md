@@ -6,7 +6,7 @@ Link | Description
 `==` `+=` `-=` `*=` `/=` `%=` `^=`<br>`&=` `\|=` `~=`<br>`:<<:=` `:>>:=` `:>>>:=`<br>`.=` | [Assignment Operators](Operators#Assignment-Operators)
 `&` `\|` `~` `!`<br>`:<<:` `:>>:` `:>>>:` | [Bitwise Operators](Operators#Bitwise-Operators)
 `==` `!=` `<` `<=` `>` `>=`               | [Comparison Operators](Operators#Comparison-Operators)
-`is` `is not`                             | [Reference Comparison Operators](Operators#Comparing-References)
+`is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `.`                                       | [Context Access Operator](Operators#Context-Access-Operator)
 `(...)`                                   | [Expression Grouping Operator](Operators#Expression-Grouping-Operator)
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
