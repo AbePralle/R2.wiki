@@ -103,6 +103,7 @@ Operator | Description
 `or`     | Logical Or
 `and`    | Logical And
 `==` `!=` `<` `<=` `>` `>=` | Comparison
+`is` `is not`               | Reference Comparison
 `~`      | Bitwise Xor (Bitwise Exclusive Or)
 `\|`     | Bitwise Or
 `&`      | Bitwise And
