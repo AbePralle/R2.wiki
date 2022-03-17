@@ -78,6 +78,13 @@ Operator | Description
 `xor`    | Logical Exclusive Or
 `not`    | Logical Not (unary operator)
 
+# Reference Comparison Operators
+
+Operator | Description
+---------|-------------------------
+`is`     | `a is b` returns true if `a` and `b` both reference the same object.
+`is not` | `a is not b` returns true if `a` and `b` reference different objects.
+
 # Stepper Operators
 
 Operator | Description
