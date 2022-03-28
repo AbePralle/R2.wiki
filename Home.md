@@ -13,23 +13,25 @@ Link | Description
 `and` `or` `xor` `not`                    | [Logical Operators](Operators#Logical-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
+[aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions. 
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
 [Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
-[[class]]      | Define a new datatype as a standard *object class* or a pass-by-value *compound class*.
+[class](Classes)                  | Define a new datatype as a standard *object class* or a pass-by-value *compound class*.
 [[Comments]]   | `# single-line`, `#{...multi-line...}#`, `----...HR comment...`, `====...HR comment...`.
 [[Compounds]]  | Compounds are pass-by-value objects.
 [[$define]]    | Define an identifier as an arbitrary expression.
+[essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
-[GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [[class]] section containing global methods (AKA static methods).
+[GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section containing global methods (AKA static methods).
 [[$include]]   | Includes the specified file as part of the project.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
-[METHODS](Methods#METHODS) | Begins a [[class]] section containing object methods.
+[METHODS](Methods#METHODS) | Begins a [class](Classes#Methods) section containing object methods.
 [module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
-[NATIVE](Native-Code#NATIVE)  | Begins a native code [[class]] section.
+[NATIVE](Native-Code#NATIVE)  | Begins a native code [class](Classes#NATIVE) section.
 [native](Native-Code#nativeC)| Specifies a native property belonging to a class.
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
 [nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file.
@@ -37,10 +39,11 @@ Link | Description
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
-[[PROPERTIES]] | A [[class]] section that declares object properties (instance variables/member variables).
+[[PROPERTIES]] | A [class](Classes#Properties) section that declares object properties (instance variables/member variables).
 [Real32](Primitives#Real32) | 32-bit real number (float).
 [Real64](Primitives#Real64) | 64-bit real number (double).
 [return](Routines)  | Terminates execution of the current method or routine, optionally returning a value.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
+[singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
 [[String]]     | Built-in variable type for storing text.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
