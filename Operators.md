@@ -57,6 +57,13 @@ Operator | Description
 ---------|-------------------------
 `.`      | Access (`obj.property`)
 
+# Conversion Operators
+
+Operator | Description
+---------|-------------------------
+`->`     | Convert. Convert a value to a different type - `a->BType` converts value `a` to type `BType`. Convert automatically works with primitives. To work with objects and compounds, define `method to->Type` (e.g. `method to->String`) and those conversion methods will be automatically invoked when the operator is used.
+<code>-&gt;(as&nbsp;Type)</code><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Cast-As. When called on reference `obj` of any type, `obj->(as SomeType)` produces a reference of type `SomeType` if `obj instanceOf SomeType`; otherwise it produces `null`.
+
 # Expression Grouping Operator
 
 Operator | Description
@@ -113,6 +120,6 @@ Operator | Description
 `^`         | Power
 `!` `not` `-` `++` `--` | Bitwise Complement, Logical Not, Negate, Pre-increment, Pre-decrement (unary prefix operators)
 `++` `--`    | Post-increment, Post-decrement (unary postfix operators)
-`.`, `[...]` | Access and Indexed Access
+`.`, `[...]`, `->`, `->(as Type)` | Access, Indexed Access, Convert, Cast-As
 `(...)`      | Expression Grouping
 
