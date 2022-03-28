@@ -1,0 +1,135 @@
+# Syntax
+
+    class Name<<Template-Parameters>>( constructor-properties ) : Base-Types [attributes]
+      NATIVE
+        # Native C code
+        nativeHeader @|<C code injected into .h header>
+                      |<continuation of previous line>
+
+        nativeCode   @|<C code injected into .c source>
+
+      GLOBAL PROPERTIES
+        # AKA static variables or class variables.
+        name [= initial-value] [, ...] [: Type]
+
+      GLOBAL METHODS
+        # AKA static methods or class methods.
+        method create(...)->Name
+          # Factory constructor.
+
+        method name
+          ...
+
+        method name( arg:Type, property-name, arg=default:Type, &flag )->ReturnType
+          ...
+          return xyz
+
+      PROPERTIES
+        # AKA instance variables.
+        name [= initial-value], ... [: Type]
+        native "C code;"
+
+      METHODS
+        # AKA instance methods or member methods.
+        method init
+          # Default constructor.
+
+        method init( ... )
+          # Overloaded constructor.
+
+        method name
+          ...
+
+        method name( arg:Type, property-name, arg=default:Type, &flag )->ReturnType
+          ...
+          return xyz
+    endClass
+
+# `class` Declaration
+
+## Simplest Form
+
+    class ABC
+    endClass
+
+    class ABC;  # alternative
+
+    local obj = ABC()
+
+## Simple Classes With Properties
+
+    class Int32Pair
+      PROPERTIES
+        a : Int32
+        b : Int32
+
+      METHODS
+        method init( a, b )
+    endClass
+
+    class Real64Pair
+      PROPERTIES
+        a : Real64
+        b : Real64
+
+      METHODS
+        method init( a, b )
+    endClass
+
+    local pair = Int32Pair(3,4)
+    pair.a += pair.b
+    ++pair.b
+
+## Simple Classes With Constructor Properties
+
+    class Int32Pair( a:Int32, b:Int32 )
+    endClass
+
+    class Real64Pair( a:Real64, b:Real64 );
+
+    local pair = Int32Pair(3,4)
+    pair.a += pair.b
+    ++pair.b
+
+## Class Templates
+
+    class Pair<<$Type>>( a:$Type, b:$Type );
+
+    local pair = Pair<<Int32>>(3,4)
+    pair.a += pair.b
+    ++pair.b
+
+## Base Types (Extended Classes)
+
+    class Pet( name:String )
+      METHODS
+        method speak
+          println "$ makes a noise"(name)
+    endClass
+
+    class Cat : Pet
+      METHODS
+        method speak
+          println "$ meows"(name)
+    endClass
+
+    local pet = Cat("Fluffy")
+    pet.speak  # Fluffy meows
+
+    println pet instanceOf Cat  # true
+    println pet instanceOf Pet  # true
+    println pet instanceOf Dog  # false
+
+## Attributes
+
+    class PetManager [essential singleton]
+      ...
+    PetManager.add( Cat("Fluffy") )
+    
+Attribute | Description
+----------|------------
+aspect    | Class defines an *aspect* instead of a regular object. An aspect is like a Java *interface* with properties and method definitions; class elements are "copy-pasted" into an extended class when it *incorporates* that aspect. See [[Aspects]].
+essential | An *essential* class is included in the compiled output even if it is unused, normally because linked code will call methods of the essential class. Furthermore essential singletons are initialized when the program launches instead of waiting until the singleton is first referenced.
+primitive | Designates this class as a primitive type. This is for internal use only; new primitive types cannot be added without modifying the RogueC compiler.
+singleton | Automatically creates a global singleton reference for an object of this class. When the reference is first read, an object of this class is created (if necessary) and assigned to the reference. Singletons can be reassigned to be any extended class object; they can also be assigned `null`.
+
