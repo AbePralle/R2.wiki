@@ -20,3 +20,7 @@
     else
       multi-line-statements
     endIf
+
+# Description
+
+Any given `if` statement must consist of all single-line or all multi-line alternatives. They cannot be mixed & matched.
