@@ -24,11 +24,13 @@ Link | Description
 [essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
 [GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section containing global methods (AKA static methods).
+[if/elseIf/else/endIf](if) | Standard conditional control structure. 
 [[$include]]   | Includes the specified file as part of the project.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
+[loop/loop(n)/endLoop](loop)  | Simple loop structure for infinite loops and fixed count loops.
 [METHODS](Methods#METHODS) | Begins a [class](Classes#Methods) section containing object methods.
 [module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
 [NATIVE](Native-Code#NATIVE)  | Begins a native code [class](Classes#NATIVE) section.
@@ -47,3 +49,6 @@ Link | Description
 [singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
 [[String]]     | Built-in variable type for storing text.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
+[which/case/others/endWhich](which) | Selection control structure analogous to `switch`.
+[whichIs/case/others/endWhichIs](which#whichIs) | Similar to `which` but uses `is` instead of `==` to test.
+[while/endWhile](while) | Standard conditional loop.
