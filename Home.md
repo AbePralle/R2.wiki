@@ -49,6 +49,7 @@ Link | Description
 [singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
 [[String]]     | Built-in variable type for storing text.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
+[which{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
 [which/case/others/endWhich](which) | Selection control structure analogous to `switch`.
 [whichIs/case/others/endWhichIs](which#whichIs) | Similar to `which` but uses `is` instead of `==` to test.
 [while/endWhile](while) | Standard conditional loop.
