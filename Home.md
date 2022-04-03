@@ -13,6 +13,7 @@ Link | Description
 `and` `or` `xor` `not`                    | [Logical Operators](Operators#Logical-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
+`instanceOf`, `isType`                    | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
 [aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions. 
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
