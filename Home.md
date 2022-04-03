@@ -45,6 +45,7 @@ Link | Description
 [Real32](Primitives#Real32) | 32-bit real number (float).
 [Real64](Primitives#Real64) | 64-bit real number (double).
 [return](Routines)  | Terminates execution of the current method or routine, optionally returning a value.
+[roguec](RogueC)    | The Rogue compiler.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
 [[String]]     | Built-in variable type for storing text.
