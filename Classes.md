@@ -38,7 +38,7 @@
           # Overloaded constructor.
 
         method on_cleanup
-          # Optional, called when an object is being deleted.
+          # Optional, called when an object is about to be deleted.
 
         method name
           ...
