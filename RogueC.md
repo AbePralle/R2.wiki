@@ -1,6 +1,6 @@
 # Usage
 
-  roguec [OPTIONS] filename.rogue [filename2.rogue ...]
+    roguec [OPTIONS] filename.rogue [filename2.rogue ...]
 
 # Options
 
