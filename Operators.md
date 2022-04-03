@@ -99,6 +99,13 @@ Operator | Description
 `++`     | Increment (`++a` is Pre-increment; `a++` is Post-increment)
 `--`     | Decrement (`--a` is Pre-decrement; `a--` is Post-decrement)
 
+# Type Evaluation Operators
+
+Operator     | Description
+-------------|-------------------------
+`instanceOf` | `a instanceOf T` returns true if object or type `a` is type `T` or is a direct or indirect subclass of type `T`.
+`isType`     | `a isType T` returns true if object or type `a` is exactly type `T`. This is useful for evaluating template parameters and defined constants for code branching purposes.
+
 # Operator Precedence
 
 The operators below are listed from lowest to highest precedence.
@@ -110,7 +117,7 @@ Operator | Description
 `or`     | Logical Or
 `and`    | Logical And
 `==` `!=` `<` `<=` `>` `>=` | Comparison
-`is` `is not`               | Reference Comparison
+`is` `is not`, `instanceOf`, `isType` | Reference Comparison and Type Evaluation
 `~`      | Bitwise Xor (Bitwise Exclusive Or)
 `\|`     | Bitwise Or
 `&`      | Bitwise And
@@ -122,4 +129,3 @@ Operator | Description
 `++` `--`    | Post-increment, Post-decrement (unary postfix operators)
 `.`, `[...]`, `->`, `->(as Type)` | Access, Indexed Access, Convert, Cast-As
 `(...)`      | Expression Grouping
-
