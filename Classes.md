@@ -37,6 +37,9 @@
         method init( ... )
           # Overloaded constructor.
 
+        method on_cleanup
+          # Optional, called when an object is being deleted.
+
         method name
           ...
 
