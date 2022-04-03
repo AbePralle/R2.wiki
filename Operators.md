@@ -117,7 +117,7 @@ Operator | Description
 `or`     | Logical Or
 `and`    | Logical And
 `==` `!=` `<` `<=` `>` `>=` | Comparison
-`is` `is not`, `instanceOf`, `isType` | Reference Comparison and Type Evaluation
+`is` `is not` `instanceOf` `isType` | Reference Comparison and Type Evaluation
 `~`      | Bitwise Xor (Bitwise Exclusive Or)
 `\|`     | Bitwise Or
 `&`      | Bitwise And
