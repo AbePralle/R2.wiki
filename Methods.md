@@ -10,11 +10,18 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
 
       METHODS
         method name( arg1:Type1, arg2=default_value:Type2, property_name )
+
         method name( ... )->ReturnType
+          ...
+          return result
+
         method name( ..., &named_arg, &named_arg2:Type, ... )
-           ...
-           return
-           return result
+          ...
+          if (...) return
+
+        method name( ... )->this
+          ...
+          return this
 
 If a parameter doesn't give a `:Type` and it's not a [Named Argument](Named-Arguments) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
 
@@ -44,6 +51,10 @@ See also: [[Named Arguments]].
 A method (AKA *Object Method*) can access any properties or other methods contained within the context of the object the method was called on.
 
 Object methods all have an implicit variable `this` which is a reference to the object context that the method was called on.
+
+## Return Type `this`
+
+If `this` is used as a return type, it sets the return type to be the type of "this" class and implies that "this" object (as opposed to a different object) will be the return value, although that is not enforced in the compiler. This is most often used for call chaining, but see [[Context Blocks]] as a better alternative to call chaining in most cases.
 
 # `GLOBAL METHODS`
 
