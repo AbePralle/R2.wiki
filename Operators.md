@@ -74,7 +74,7 @@ Operator | Description
 
 Operator | Description
 ---------|-------------------------
-`[...]`  | Indexed Access (AKA Element Access; `list[i] = x`)
+`[...]`  | Indexed Access (AKA Element Access; `list[i] = x`). An *indexed get* `obj[i]` resolves to `obj.at(i)` (if available) or else `obj.get(i)`. An *indexed set* `obj[i] = x` resolves to `obj.set(i,x)`.
 
 # Logical Operators
 
