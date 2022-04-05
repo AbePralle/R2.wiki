@@ -57,6 +57,12 @@ Operator | Description
 ---------|-------------------------
 `.`      | Access (`obj.property`)
 
+# Context Block Operator
+
+Operator   | Description
+-----------|-------------------------
+`.[...]` | Context Block Operator that provides a better alternative to call chaining. See [[Context Blocks]].
+
 # Conversion Operators
 
 Operator | Description
@@ -130,5 +136,5 @@ Operator | Description
 `^`         | Power
 `!` `not` `-` `++` `--` | Bitwise Complement, Logical Not, Negate, Pre-increment, Pre-decrement (unary prefix operators)
 `++` `--`    | Post-increment, Post-decrement (unary postfix operators)
-`.`, `[...]`, `->`, `->(as Type)` | Access, Indexed Access, Convert, Cast-As
+`.` `.[...]` `[...]` `->` `->(as Type)` | Access, Context Block, Indexed Access, Convert, Cast-As
 `(...)`      | Expression Grouping
