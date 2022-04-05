@@ -9,13 +9,23 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
         property_name : Type
 
       METHODS
-        method name( arg1:Type1, arg2=default_value:Type2, property_name )
+        method init
+          # Initializer; automatically called for constructor XYZ()
+
+        method init( param:Type )
+          # Overloaded initializer; automatically called for constructor XYZ(arg)
+
+        method init_object
+          # Automatically called whenever an object is created, before init().
+          # The compiler inserts code here to initialize properties.
+
+        method name( param1:Type1, param2=default_value:Type2, property_name )
 
         method name( ... )->ReturnType
           ...
           return result
 
-        method name( ..., &named_arg, &named_arg2:Type, ... )
+        method name( ..., &optional_flag, &optional_param:Type, ... )
           ...
           if (...) return
 
@@ -23,7 +33,7 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
           ...
           return this
 
-If a parameter doesn't give a `:Type` and it's not a [Named Argument](Named-Arguments) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
+If a parameter doesn't give a `:Type` and it's not an `&optional` ([Named Argument](Named-Arguments)) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
 
 For example, this pattern is common in object-oriented languages:
 
