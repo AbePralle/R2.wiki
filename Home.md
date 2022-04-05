@@ -7,7 +7,7 @@ Link | Description
 `&` `\|` `~` `!`<br>`:<<:` `:>>:` `:>>>:` | [Bitwise Operators](Operators#Bitwise-Operators)
 `==` `!=` `<` `<=` `>` `>=`               | [Comparison Operators](Operators#Comparison-Operators)
 `.`                                       | [Context Access Operator](Operators#Context-Access-Operator)
-`.[ ... ]`                                | [Context Block Operator](Operators#Context-Block-Operator)
+`.[...]`                                | [Context Block Operator](Operators#Context-Block-Operator)
 `->` `->(as Type)`                        | [Conversion Operators](Operators#Conversion-Operators)
 `(...)`                                   | [Expression Grouping Operator](Operators#Expression-Grouping-Operator)
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
