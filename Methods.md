@@ -25,7 +25,7 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
           ...
           return result
 
-        method name( ..., &optional_flag, &optional_param:Type, ... )
+        method name( ..., &default_flag, &default_param:Type, ... )
           ...
           if (...) return
 
@@ -33,7 +33,7 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
           ...
           return this
 
-If a parameter doesn't give a `:Type` and it's not an `&optional` ([Named Argument](Named-Arguments)) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
+If a parameter doesn't give a `:Type` and it's not a `&default` ([Named Argument](Named-Arguments)) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
 
 For example, this pattern is common in object-oriented languages:
 
