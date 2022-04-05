@@ -1,10 +1,16 @@
-# Definition Syntax
+# Flag Parameters and Default Parameters
 
-    method m( ..., &flag, base=10:Int32 )
+    method m( ..., &flag, &base=10 )
 
-Declaring a parameter with `&name` is shorthand for `name=false:Logical`. This is technically called a *flag parameter*. It is independent of but complementary to the *named arguments* call syntax, below.
+Declaring a parameter with `&name` is shorthand for `name=false:Logical`. This is called a **flag parameter**.
 
-# Call Syntax
+Declaring `&name=10` is shorthand for `name=10:Int32`. Declaring `&name:Int32` is shorthand for `name=0:Int32`. These are called **default parameters**. Flag parameters are a specialized kind of default parameter.
+
+Default parameter syntax is independent of but complementary to the **named arguments** call syntax, below.
+
+# Named Arguments
+
+## Call Syntax
 
     obj.m( ..., &flag )
     obj.m( ..., &!flag )
@@ -12,7 +18,7 @@ Declaring a parameter with `&name` is shorthand for `name=false:Logical`. This i
     local flag = ...
     obj.m( ..., &=flag )
 
-# Description
+## Description
 
 *Any* argument can be passed as a named argument by writing `&parameter_name` in one of several possible variations:
 
