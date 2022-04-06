@@ -27,6 +27,7 @@ Named Argument | Description
 &name          | Passes `true` to parameter `name`.
 &!name         | Passes `false` to parameter `name`.
 &name=value    | Passes `value` to parameter `name`.
+&=name         | Passes `name` to the parameter of the same name. Equivalent to `&name=name`.
 
 Reasons to use named arguments include:
 
