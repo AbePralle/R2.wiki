@@ -197,3 +197,38 @@ A class `PROPERTIES` section defines the properties (object properties AKA insta
 A class `METHODS` section defines methods (object methods) that can be called on every instantiated object of that class.
 
 See also: [METHODS](Methods#Methods)
+
+# Property Getters
+
+    class String
+      PROPERTIES
+        hash_code : Int32?
+
+      METHODS
+        method hash_code->Int32
+          if (not @hash_code) calculate_hash_code
+          return @hash_code.value
+    ...
+    println "Hello World".hash_code
+
+A **property getter** is a method with the same name as an existing property (or even a non-existent property). Any standard reading of that property results in the getter method being called to compute the result. Use **direct property access** (`@property_name`) to bypass a property getter.
+
+# Property Setters
+
+    class Progress( percent=0:Int32 )
+      METHODS
+        method set_percent( new_value:Int32 )
+          @percent = new_value.clamped(0,100)
+    ...
+    local progress = Progress()
+    progress.percent = 110
+    println progress.percent  # 100
+
+A **property setter** is a method that begins with `set_` and ends with the same name as an existing property (or even a non-existent property). Any standard assignment to that property results in the setter method being called to store the result. Use **direct property access** (`@property_name = value`) to bypass a property setter.
+
+# Direct Property Access
+
+    println @property_name     # bypasses any property getter
+    println obj.@property_name
+    @property_name = x         # bypasses any property setter
+    obj.@property_name = x
