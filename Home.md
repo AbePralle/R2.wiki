@@ -15,6 +15,7 @@ Link | Description
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
 `instanceOf` `isType` `isCompound` `isPrimitive` `isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
+`@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
 [aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions. 
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
@@ -25,7 +26,8 @@ Link | Description
 [[$define]]    | Define an identifier as an arbitrary expression.
 [essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
-[GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section containing global methods (AKA static methods).
+[GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section that defines global methods (AKA static methods).
+[GLOBAL PROPERTIES](Classes#GLOBAL-PROPERTIES) | Begins a class section that defines global properties (AKA static properties).
 [if/elseIf/else/endIf](if) | Standard conditional control structure. 
 [[$include]]   | Includes the specified file as part of the project.
 [Int32](Primitives#Int32) | 32-bit integer (int).
