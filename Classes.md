@@ -27,6 +27,7 @@
       PROPERTIES
         # AKA instance variables.
         name [= initial-value], ... [: Type]
+        x = 5 : Int32  # example
         native "C code;"
 
       METHODS
@@ -46,6 +47,14 @@
         method name( arg:Type, property-name, arg=default:Type, &flag )->ReturnType
           ...
           return xyz
+
+        method set_x( new_x:Int32 )
+          # Optional setter method for property 'x'. Called when you write "x = value" or obj.x = value".
+          @x = new_x   # use '@' for direct access to 'x'; otherwise this would be an infinite recursion.
+
+        method x->Int32
+          # Optional getter method for property 'x'.
+          return @x  # use '@' for direct access to 'x' within this getter.
     endClass
 
 # `class` Declaration
@@ -136,3 +145,55 @@ essential | An *essential* class is included in the compiled output even if it i
 primitive | Designates this class as a primitive type. This is for internal use only; new primitive types cannot be added without modifying the RogueC compiler.
 singleton | Automatically creates a global singleton reference for an object of this class. When the reference is first read, an object of this class is created (if necessary) and assigned to the reference. Singletons can be reassigned to be any extended class object; they can also be assigned `null`.
 
+# `GLOBAL PROPERTIES`
+
+    class MyClass
+      GLOBAL PROPERTIES
+        x : Int32
+    ...
+    MyClass.x = y
+    
+
+Any variable defined in a `GLOBAL PROPERTIES` section has the same value for all objects of the class and can be accessed using the class name instead of an object reference. Some languages call these "static variables" or "class properties".
+
+# `GLOBAL METHODS`
+
+    class Geometry
+      GLOBAL METHODS
+        method hypotenuse( x:Real64, y:Real64 )->Real64
+          return (x*x + y*y).sqrt
+    ...
+    println Geometry.hypotenuse( 3, 4 )  # 5.0
+
+Like global properties, methods defined in a `GLOBAL METHODS` section can be called on a class name instead of an object reference. They can access global properties but not object properties. Some languages call these "static methods" or "class methods".
+
+See also: [GLOBAL METHODS](Methods#Global-Methods)
+
+# `PROPERTIES`
+
+    class XY
+      PROPERTIES
+        x : Real64
+        y : Real64
+    endClass
+
+    local xy = XY()
+    xy.x = 3
+    xy.y = 4
+
+A class `PROPERTIES` section defines the properties (object properties AKA instance variables) that belong to every instantiated object of that class.
+
+# `METHODS`
+
+    class XY( x:Real64, y:Real64 )
+      METHODS
+        method hypotenuse->Real64
+          return Geometry.hypotenuse(x,y)
+    endClass
+
+    local xy = XY(3,4)
+    println xy.hypotenuse # 5.0
+
+A class `METHODS` section defines methods (object methods) that can be called on every instantiated object of that class.
+
+See also: [METHODS](Methods#Methods)
