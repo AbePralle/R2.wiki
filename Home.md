@@ -11,7 +11,7 @@ Link | Description
 `->` `->(as Type)`                        | [Conversion Operators](Operators#Conversion-Operators)
 `(...)`                                   | [Expression Grouping Operator](Operators#Expression-Grouping-Operator)
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
-`and` `or` `xor` `not`                    | [Logical Operators](Operators#Logical-Operators)
+`and` `or` `xor` `not` `?`                | [Logical Operators](Operators#Logical-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
 `instanceOf` `isType` `isCompound` `isPrimitive` `isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
