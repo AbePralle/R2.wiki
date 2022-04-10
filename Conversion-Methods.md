@@ -24,4 +24,4 @@ When the conversion command `value->Type2` is given, and `value` is of type `Typ
 
 # See Also
 
-- [`description()`](description)
+- [`description()` and `to->String`](description()-and-to--String)
