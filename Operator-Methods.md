@@ -93,7 +93,7 @@ Operator | Name
 ~        | Bitwise Xor
 !        | Bitwise Complement (Bitwise Not)
 
-* Note: both pre-increment and post-increment call the same `operator++` method on objects and compounds; same for pre/post-decrement. Either treat object & compound `++` as a standalone "increment" or else treat it as pre-increment-only.
+* Note: objects and compounds only support pre-increment and pre-decrement (`++obj`, `--obj`) steppers; they do not support post-increment and post-decrement. Only primitives support all pre/post-increment/decrement operations.
 
 # Description
 
