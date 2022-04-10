@@ -30,7 +30,7 @@
         method operator?->Logical
           return ...
 
-        method operator--()->ResultType
+        method operator--()
           # Unary decrement
           ...
 
@@ -87,13 +87,13 @@ It is never necessary for both methods to exist in a class, but if they do then 
 Operator | Name
 ---------|-------------
 ?        | Logicalize
-\-        | Negate
+\-       | Negate
 ++       | Increment*
 --       | Decrement*
 ~        | Bitwise Xor
 !        | Bitwise Complement (Bitwise Not)
 
-* Note: there are not separate methods for Pre-Increment vs. Post-Increment (and same with Decrement). Instead the RogueC compiler will ensure that an increment or decrement method is called at the appropriate time.
+* Note: both pre-increment and post-increment call the same `operator++` method on objects and compounds; same for pre/post-decrement. Either treat object & compound `++` as a standalone "increment" or else treat it as pre-increment-only.
 
 # Description
 
