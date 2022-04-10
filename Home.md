@@ -23,6 +23,7 @@ Link | Description
 [class](Classes)                  | Define a new datatype as a standard *object class* or a pass-by-value *compound class*.
 [[Comments]]   | `# single-line`, `#{...multi-line...}#`, `----...HR comment...`, `====...HR comment...`.
 [[Compounds]]  | Compounds are pass-by-value objects.
+[[Conversion Methods]] | Methods that define how conversions between various types are performed.
 [[$define]]    | Define an identifier as an arbitrary expression.
 [essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
@@ -42,6 +43,8 @@ Link | Description
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
 [nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file.
 [null](Objects-and-References#Literal-Null) | A null object reference.
+[[Operator Methods]] | Methods that allow math operators (`+`, `-`, etc.) to be used with objects and compounds.
+[[Optional Types]] | Any type name ending with `?` is an optional type.
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
