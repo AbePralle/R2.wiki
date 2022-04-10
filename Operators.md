@@ -1,3 +1,7 @@
+# Operator Methods
+
+For using operators on objects and compounds, see [[Operator Methods]].
+
 # Arithmetic Operators
 
 Operator | Description
