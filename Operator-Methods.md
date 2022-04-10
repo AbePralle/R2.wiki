@@ -38,6 +38,8 @@
 
 ## Definable Binary Operator Methods
 
+See next section for comparison operator methods - `==`, `<`, etc.
+
 Operator | Name
 ---------|-------------
 \+        | Plus
@@ -51,6 +53,34 @@ Operator | Name
 :<<:     | Bit Shift Left
 :>>:     | Bit Shift Right
 :>>>:    | Bit Shift Right with Sign Extend
+
+## Definable Comparison Operator Methods
+
+### Syntax
+
+    GLOBAL METHODS
+      method operator<>( left:ThisType, right:OtherType )->Int32
+        return ... # negative if left < right, zero if left == right,
+                   # positive if left > right
+
+      method operator==( left:OtherType, right:ThisType )->Logical
+        if (...) return true
+        else     return false
+
+    METHODS
+      method operator<>( right:OtherType )->Int32
+        ...
+
+      method operator==( right:OtherType )->Logical
+        ...
+
+Rogue has seven value comparison operators: `==` `!=` `<` `<=` `>` `>=` `<>`.
+
+All seven operators are supported by implementing a single method: `method operator<>(...)->Int32`. It should return a negative value if "this value"/left-hand value is less than the right-hand value, zero if equal, or positive if greater-than. The compiler generates code to interpret the results for a `<` operation, `>=`, etc.
+
+If a class is not "comparable" in terms of greater-than and less-than, the `==` and `!=` operators can be implemented with `method operator==(...)->Logical`. Again the compiler takes care of adapting the result from `operator==()` for the `!=` operator.
+
+It is never necessary for both methods to exist in a class, but if they do then `method operator<>()` will be used.
 
 ## Definable Unary Operator Methods
 
