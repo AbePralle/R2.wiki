@@ -15,7 +15,9 @@ Link | Description
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
 `instanceOf` `isType` `isCompound` `isPrimitive` `isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
-`@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
+`@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses
+`%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
+[getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
 [aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions. 
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
