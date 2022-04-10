@@ -47,7 +47,7 @@ Operator | Name
 %        | Mod
 ^        | Power
 &        | Bitwise And
-|        | Bitwise Or
+\|        | Bitwise Or
 :<<:     | Bit Shift Left
 :>>:     | Bit Shift Right
 :>>>:    | Bit Shift Right with Sign Extend
