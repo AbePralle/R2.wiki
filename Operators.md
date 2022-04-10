@@ -89,7 +89,8 @@ Operator | Description
 `and`    | Logical And
 `or`     | Logical Or
 `xor`    | Logical Exclusive Or
-`not`    | Logical Not (unary operator)
+`not`    | Logical Not (unary operator - `not a`)
+`?`      | Logicalize (unary operator - `a?`). Converts any type of value into a Logical. Non-zero primitives logicalize to `true`. For compounds, a logicalize [operator method](Operator-Methods) (`operator?`) is called if it exists, or else a Logical [conversion method](Conversion-Methods) must exist and that is called. Reference types are handled the same as compounds except that if neither an operator method nor a conversion method exists then any non-null reference becomes `true`.
 
 # Reference Comparison Operators
 
@@ -135,6 +136,6 @@ Operator | Description
 `*` `/` `%` | Multiply, Divide, and Mod
 `^`         | Power
 `!` `not` `-` `++` `--` | Bitwise Complement, Logical Not, Negate, Pre-increment, Pre-decrement (unary prefix operators)
-`++` `--`    | Post-increment, Post-decrement (unary postfix operators)
+`++` `--` `?`  | Post-increment, Post-decrement, Logicalize (unary postfix operators)
 `.` `.[...]` `[...]` `->` `->(as Type)` | Access, Context Block, Indexed Access, Convert, Cast-As
 `(...)`      | Expression Grouping
