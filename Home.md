@@ -58,6 +58,7 @@ Link | Description
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
 [[String]]     | Built-in variable type for storing text.
+[[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
 [which{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
 [which/case/others/endWhich](which) | Selection control structure analogous to `switch`.
