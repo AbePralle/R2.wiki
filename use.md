@@ -28,3 +28,9 @@ Returns the acquired resource to the provider.
       println builder
     endUse
 
+    # Equivalent to
+    local provider = String.pool
+    local builder = provider.on_use
+    builder.print "Hello World!"
+    println builder
+    provider.on_end_use( builder )
