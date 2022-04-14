@@ -38,23 +38,53 @@
 
 ## Definable Binary Operator Methods
 
-See next section for comparison operator methods - `==`, `<`, etc.
-
 Operator | Name
 ---------|-------------
-\+        | Plus
-\-        | Minus
-\*        | Times
+\+       | Plus
+\-       | Minus
+\*       | Times
 /        | Divide
 %        | Mod
 ^        | Power
 &        | Bitwise And
-\|        | Bitwise Or
+\|       | Bitwise Or
 :<<:     | Bit Shift Left
 :>>:     | Bit Shift Right
 :>>>:    | Bit Shift Right with Sign Extend
 
+See the next section for comparison operator methods `==` and `<>`.
+
+### Description
+
+When a binary operator is applied to two operands such as `a + b`, where `a` is type `A` and `b` is type `B`, the compiler chooses operator methods in the following order of preference:
+
+1. `A.operator+(A,B)` (global method)
+2. `A.operator+(B)`
+3. `B.operator+(A,B)` (global method)
+
+The advantage of global operator methods is that they can work with null references on the left-hand side.
+
+The advantage of object (non-global) operator methods is that dynamic dispatch ensures that the operator method called depends on the type of the left-hand *object* rather than the type of the left-hand *reference*.
+
+A developer might choose to use one or the other - or both in tandem as shown here:
+
+    class XYZ
+      GLOBAL METHODS
+        method operator+( left:XYZ, right:SomeType )->ResultType
+          if (left is null) return ...
+          return left.operator+( right )
+
+      METHODS
+        method operator+( right:SomeType )->ResultType
+          return ...
+
+
 ## Definable Comparison Operator Methods
+
+Operator | Name
+---------|-------------
+==       | Equals
+<>       | Compare
 
 ### Syntax
 
@@ -88,34 +118,47 @@ Operator | Name
 ---------|-------------
 ?        | Logicalize
 \-       | Negate
-++       | Increment*
---       | Decrement*
+++       | Increment
+--       | Decrement
 ~        | Bitwise Xor
 !        | Bitwise Complement (Bitwise Not)
 
-* Note: objects and compounds only support pre-increment and pre-decrement (`++obj`, `--obj`) steppers; they do not support post-increment and post-decrement. Only primitives support all pre/post-increment/decrement operations.
+### Notes
 
-# Description
+- Objects and compounds only support pre-increment and pre-decrement (`++obj`, `--obj`) steppers; they do not support post-increment and post-decrement. Only primitives support all pre/post-increment/decrement operations.
+- In some expression `++a`, if no `operator++` method is defined then Rogue falls back to use `a += 1` if method `operator+=` is defined or else `a = a + 1` if only `operator+` is defined.
 
-When a binary operator is applied to two operands such as `a + b`, where `a` is type `A` and `b` is type `B`, the compiler chooses operator methods in the following order of preference:
+## Definable Op-and-Assign Operator Methods
 
-1. `A.operator+(A,B)` (global method)
-2. `A.operator+(B)`
-3. `B.operator+(A,B)` (global method)
+Operator | Name
+---------|-------------
++=       | Add-and-Assign
+-=       | Subtract-and-Assign
+*=       | Multiply-and-Assign
+/=       | Divide-and-Assign
+%=       | Mod-and-Assign
+^=       | Power-and-Assign
+&=       | Bitwise-And-and-Assign
+|=       | Bitwise-Or-and-Assign
+~=       | Bitwise-Xor-and-Assign
+:<<:     | Bit-Shift-Left-and-Assign
+:>>:     | Bit-Shift-Right-and-Assign
+:>>>:    | Bit-Shift-Right-With-Sign-Extend-and-Assign
 
-The advantage of global operator methods is that they can work with null references on the left-hand side.
-
-The advantage of object (non-global) operator methods is that dynamic dispatch ensures that the operator method called depends on the type of the left-hand *object* rather than the type of the left-hand *reference*.
-
-A developer might choose to use one or the other - or both in tandem as shown here:
+### Syntax
 
     class XYZ
       GLOBAL METHODS
-        method operator+( left:XYZ, right:SomeType )->ResultType
-          if (null) return ...
-          return left.operator+( right )
+        method operator+=( left:XYZ, right:SomeType )
+           ...
 
       METHODS
-        method operator+( right:SomeType )->ResultType
-          return ...
+        method operator-=( right:SomeType )
+          ...
+
+
+### Notes
+
+- In some expression `a += b`, if no `operator+=` method is defined then Rogue falls back to use `a = a + b` if method `operator+` is defined.
+- `.=` (Access-and-Assign) cannot be defined as an operator method.
 
