@@ -30,7 +30,7 @@
         method operator?->Logical
           return ...
 
-        method operator--()
+        method operator--
           # Unary decrement
           ...
 
