@@ -12,14 +12,19 @@
 
 ## `forEach-in`
 
-    forEach (value in collection [from ...] [step size])
-    forEach (value at index in collection [from ...] [step size])
-    forEach (... in varname=collection [from ...] [step size])
+    forEach (value in collection [from i1] [step size])
+    forEach (value at index in collection [from i1] [step size])
+    forEach (... in varname=collection [from i1] [step size])
 
 ## `forEach-of`
 
-    forEach (index of collection [from ...] [step size])
-    forEach (index of varname=collection [from ...] [step size])
+    forEach (index of collection [from i1] [step size])
+    forEach (index of varname=collection [from i1] [step size])
+
+## Anonymous `forEach`
+
+    forEach (low..high [step size])
+    forEach (collection [from i1] [step size])
 
 ## Inline `forEach`
 
