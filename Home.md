@@ -27,6 +27,7 @@ Link | Description
 [[Compounds]]  | Compounds are pass-by-value objects.
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
 [[$define]]    | Define an identifier as an arbitrary expression.
+[escapeBlock escapeForEach escapeIf escapeLoop escapeWhile](Escape Commands) | Escape commands analogous to `break` in C-family languages.
 [essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
 [GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section that defines global methods (AKA static methods).
