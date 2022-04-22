@@ -1,5 +1,5 @@
 # Description
-Rogue strings are always stored as UTF-8.
+Rogue strings are always stored internally as UTF-8.
 
 # Literal Strings
 
@@ -13,6 +13,26 @@ Rogue strings are always stored as UTF-8.
 # Notes
 - A `'single-quote literal string'` must have more than one character or else it will be treated as a [Character](Primitives#Character) instead of a `String`.
 - **Verbatim Strings** include everything exactly as typed. Escape characters have no effect.
+
+# Formatted Strings
+
+Formatted strings are a way of easily building strings containing a mix of literal characters and variable values.  The syntax is:
+
+    "literal string format with $ markers" (arg1,...)
+
+Each `$` marker is replaced with the corresponding argument.
+
+## Examples
+
+    local x=3, y=4
+    println "($,$)" (x,y+2)  # prints: (3,6)
+
+    println "The cost is $$." ('$',dollars)
+    # There is no escape for expressing a literal '$' in a formatted string;
+    # you must use a '$' as an argument or string concatenation.
+
+## Notes
+- You cannot use a string variable as the format because the underlying code transformation happens at compile time, not runtime.
 
 # Escape Sequences
 Sequence      | ASCII       | Description
