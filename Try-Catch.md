@@ -4,7 +4,7 @@
       # code
     catch ( err:MoreSpecificExceptionSubclass )
       # code
-    catch ( ExceptionSubclassOnly )
+    catch ( ExceptionSubclassWithoutVariable )
       # code
       ...
     catch ( err:MoreGeneralExceptionSubclass )
