@@ -59,6 +59,7 @@ Link | Description
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
 [[String]]     | Built-in variable type for storing text.
+[[throw]]      | Throws an exception that can be handled with a `try/catch` further up the call stack.
 [try/catch](Try-Catch) | Exception handling.
 [[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
