@@ -34,11 +34,11 @@ Link | Description
 [GLOBAL PROPERTIES](Classes#GLOBAL-PROPERTIES) | Begins a class section that defines global properties (AKA static properties).
 [if/elseIf/else/endIf](if) | Standard conditional control structure. 
 [[$include]]   | Includes the specified file as part of the project.
-[instanceOf](Type-Evaluation-Operators) | Type evaluation operator.
-[isCompound](Type-Evaluation-Operators) | Type evaluation operator.
-[isPrimitive](Type-Evaluation-Operators) | Type evaluation operator.
-[isReference](Type-Evaluation-Operators) | Type evaluation operator.
-[isType](Type-Evaluation-Operators) | Type evaluation operator.
+[instanceOf](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isCompound](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isPrimitive](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isReference](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isType](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[local]] | Declares local variables.
