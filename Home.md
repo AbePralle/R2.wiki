@@ -28,7 +28,7 @@ Link | Description
 [[contingent]] | `contingent` control structure (`contingent`/`necessary`/`sufficient`/`escapeContingent`/`satisfied`/`unsatisfied`/`endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
 [[$define]]    | Define an identifier as an arbitrary expression.
-[escapeBlock escapeForEach escapeIf escapeLoop escapeTry escapeWhile](Escape-Commands) | Escape commands analogous to `break` in C-family languages.
+[escapeBlock escapeContingent escapeForEach escapeIf escapeLoop escapeTry escapeWhile](Escape-Commands) | Escape commands analogous to `break` in C-family languages.
 [essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
 [GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section that defines global methods (AKA static methods).
@@ -51,6 +51,7 @@ Link | Description
 [native](Native-Code#nativeC)| Specifies a native property belonging to a class.
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
 [nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file.
+[necessary](contingent) | Conditional control change for the enclosing `contingent`.
 [null](Objects-and-References#Literal-Null) | A null object reference.
 [[Operator Methods]] | Methods that allow math operators (`+`, `-`, etc.) to be used with objects and compounds.
 [[Optional Types]] | Any type name ending with `?` is an optional type.
@@ -63,10 +64,13 @@ Link | Description
 [return](Routines)  | Terminates execution of the current method or routine, optionally returning a value.
 [roguec](RogueC)    | The Rogue compiler.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
+[satisfied](contingent) | A `contingent` clause executed when a contingent has a `sufficient` condition or if all contingent statements execute with all `necessary` conditions evaluating to `true`.
 [singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
 [[String]]     | Built-in variable type for storing text.
+[sufficient](contingent) | Conditional control change for the enclosing `contingent`.
 [[throw]]      | Throws an exception that can be handled with a `try/catch` further up the call stack.
 [try/catch](Try-Catch) | Exception handling.
+[unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
 [[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
 [which{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
