@@ -25,6 +25,7 @@ Link | Description
 [class](Classes)                  | Define a new datatype as a standard *object class* or a pass-by-value *compound class*.
 [[Comments]]   | `# single-line`, `#{...multi-line...}#`, `----...HR comment...`, `====...HR comment...`.
 [[Compounds]]  | Compounds are pass-by-value objects.
+[[contingent]] | `contingent` control structure (`contingent`/`necessary`/`sufficient`/`escapeContingent`/`satisfied`/`unsatisfied`/`endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
 [[$define]]    | Define an identifier as an arbitrary expression.
 [escapeBlock escapeForEach escapeIf escapeLoop escapeTry escapeWhile](Escape-Commands) | Escape commands analogous to `break` in C-family languages.
