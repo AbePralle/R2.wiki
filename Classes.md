@@ -140,7 +140,9 @@
     
 Attribute | Description
 ----------|------------
+abstract  | Class cannot be instantiated directly. Only extended classes can be instantiated. A class is most often `[abstract]` when it contains `[abstract]` methods.
 aspect    | Class defines an *aspect* instead of a regular object. An aspect is like a Java *interface* with properties and method definitions; class elements are "copy-pasted" into an extended class when it *incorporates* that aspect. See [[Aspects]].
+compound  | Class is a compound (pass-by-value) type.
 essential | An *essential* class is included in the compiled output even if it is unused, normally because linked code will call methods of the essential class. Furthermore essential singletons are initialized when the program launches instead of waiting until the singleton is first referenced.
 primitive | Designates this class as a primitive type. This is for internal use only; new primitive types cannot be added without modifying the RogueC compiler.
 singleton | Automatically creates a global singleton reference for an object of this class. When the reference is first read, an object of this class is created (if necessary) and assigned to the reference. Singletons can be reassigned to be any extended class object; they can also be assigned `null`.
