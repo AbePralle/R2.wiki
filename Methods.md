@@ -21,6 +21,8 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
 
         method name( param1:Type1, param2=default_value:Type2, property_name )
 
+        method name( ... ) [attribute list]
+
         method name( ... )->ReturnType
           ...
           return result
@@ -73,6 +75,7 @@ If `this` is used as a return type, it sets the return type to be the type of "t
     class XYZ
       GLOBAL METHODS
         method name( arg1:Type1, arg2=default_value:Type2, property_name )
+        method name( ... ) [attribute list]
         method name( ... )->ReturnType
         method name( ..., &named_arg, &named_arg2:Type, ... )
            ...
@@ -92,3 +95,12 @@ See also: [[Named Arguments]].
 ## Description
 
 Global methods (AKA *class methods* or *static methods*) are called at the class level instead of the object level like regular object methods. They are called on a class name rather than an object reference.
+
+# Attributes
+
+Attribute | Description
+----------|------------
+abstract  | Methods only (not global methods or routines). Declares an undefined method that can be called on a reference of the current class type but must be defined in an extended class. Classes declaring an `[abstract]` method must themselves be declared `[abstract]` and cannot be instantiated - only non-abstract extended classes can be instantiated.
+append    | Aspect methods only. When an aspect is incorporated into a class, the `[append]` attribute causes an aspect method to be merged in at the end of the class's definition of the same method.
+fallback  | If this method (e.g. `x()` or `set_x(...)`) is a getter or setter for a property of the same name (`x`), the property will be accessed directly when possible without going through the access method.
+insert    | Aspect methods only. When an aspect is incorporated into a class, the `[insert]` attribute causes an aspect method to be merged in at the beginning of the class's definition of the same method.
