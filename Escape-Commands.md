@@ -1,6 +1,7 @@
 # Syntax
 
     escapeBlock
+    escapeContingent
     escapeForEach
     escapeIf
     escapeLoop
