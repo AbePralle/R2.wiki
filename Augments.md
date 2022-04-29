@@ -23,3 +23,23 @@
       # Modifies only the XYZ<<Int32> template instance.
       ...
     endAugment
+
+# Batch Augment Syntax
+
+    augment
+      METHODS
+        method TypeName1.alpha(...) ...
+        method TypeName2.beta(...) ...
+        ...
+    endAugment
+
+    # The above is equivalent to:
+    augment TypeName1
+      METHODS
+        method alpha(...) ...
+    endAugment
+
+    augment TypeName2
+      METHODS
+        method beta(...) ...
+    endAugment
