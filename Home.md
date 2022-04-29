@@ -18,7 +18,8 @@ Link | Description
 `@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
 [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
-[aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions. 
+[aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions.
+[augment](Augments) | Augments can modify classes outside of their original definitions. This can be used for separation of concerns or to patch a class definition.
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
 [Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
