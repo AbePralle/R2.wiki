@@ -44,7 +44,7 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
           # Method template "overload" that will be used for calls to 'name<<String,Int32>>'
           # instead of the default template definition.
 
-If a parameter doesn't give a `:Type` and it's not a `&default` ([Named Argument](Named-Arguments)) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
+If a parameter doesn't give a `:Type` and it's not a `&default_parameter` ([Named Argument](Named-Arguments)) then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
 
 For example, this pattern is common in object-oriented languages:
 
