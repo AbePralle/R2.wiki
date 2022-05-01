@@ -35,6 +35,14 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
           ...
           return this
 
+        method call
+          # Functor syntax allows objects to be invoked using a function call syntax.
+          # Writing obj() is shorthand for obj.call().
+
+        method call( value:Real64 )->Int32
+          # Functor calls can be overloaded. This method can be called with e.g. "println obj(x)"
+          # and it will translate into "println obj.call(x)".
+
         method name<<$A,$B>>( arg:$A )->$B
           # Method template. Call with e.g. 'name<<Real64,Int32>>(value)'. Template specializers
           # (<<...>>) can be omitted if the placeholder count (e.g. <<$A,$B>> is 2) matches the
