@@ -35,6 +35,15 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
           ...
           return this
 
+        method name<<$A,$B>>( arg:$A )->$B
+          # Method template. Call with e.g. 'name<<Real64,Int32>>(value)'. Template specializers
+          # (<<...>>) can be omitted if the placeholder count (e.g. <<$A,$B>> is 2) matches the
+          # number of args; then the arg types will be used as the specializer types.
+
+        method name<<String,Int32>>( arg:String )->Int32
+          # Method template "overload" that will be used for calls to 'name<<String,Int32>>'
+          # instead of the default template definition.
+
 If a parameter doesn't give a `:Type` and it's not a `&default` ([Named Argument](Named-Arguments)) parameter then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
 
 For example, this pattern is common in object-oriented languages:
