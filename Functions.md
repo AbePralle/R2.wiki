@@ -1,0 +1,45 @@
+# Overview
+Rogue *functions* are function objects (AKA *functors*) that can be passed and stored like other objects and invoked like routines.
+
+# Function Type
+
+## Syntax
+
+    Function(ParamType1,ParamType2,...)->ReturnType
+    (Function(ParamType1,ParamType2,...)->ReturnType)
+
+## Description
+- A Function Type is the type of a variable that can store a function.
+- Parens can be added around an entire Function Type definition to avoid rare ambiguous situations.
+
+# Function
+
+## Syntax
+
+    # Single line specialized function.
+    function(param1:Type1,param2:Type2)->ReturnType: single; line; commands
+
+    # Multi-line specialized function.
+    function(...)->ReturnType
+      multi
+      line
+      commands
+    endFunction
+
+    # Single-line generic function.
+    (param1,param2) => single; line; commands
+
+    # Specialized function with value capture.
+    function(...)->ReturnType with (a,b=x,c=3,THIS=this) ...
+
+    # Generic function with value capture.
+    (params...) with (values) => ...
+
+## Description
+- Functions can be defined on the fly as part of larger expressions.
+- Specialized functions are `instanceOf` the corresponding Function Type. For example, `function(n:Int32)->Int32: return n*2` is `instanceOf` type `Function(Int32)->Int32`.
+- Generic functions must be stored in a variable with a specialized Function Type - either passed as an argument or assigned to a property or local. The parameter types and return type of a generic function is inferred at compile time.
+- When a generic function is converted into a specialized function with a return type, if the final statement is a value that is not explicitly returned then an implicit `return` is added.
+- Defining a function-with-values (that has a `with` clause) creates a new function object each time code containing the function definition is executed.
+- Functions that do not capture variables (using `with`) use a singleton class mechanism and so do not create new objects as code containing the function definition is executed.
+
