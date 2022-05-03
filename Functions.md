@@ -43,3 +43,28 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
 - Defining a function-with-values (that has a `with` clause) creates a new function object each time code containing the function definition is executed.
 - Functions that do not capture variables (using `with`) use a singleton class mechanism and so do not create new objects as code containing the function definition is executed.
 
+# Example
+
+    class Name( first:String, last:String )
+      METHODS
+        method to->String
+          # Long form
+          local fn_default = function(first:String,last:String)->String
+            return "$ $"(first,last)
+          endFunction
+          return this->String( fn_default )
+
+          # Short form
+          # return this->String( (f,l)=>"$ $"(f,l) )
+
+        method to->String( fn:Function(String,String)->String )
+          return fn(first,last)
+    endClass
+
+    local name = Name("Abe", "Pralle")
+
+    println name
+    # Abe Pralle
+
+    println name->String( (f,l)=>"$, $"(l,f) )
+    # Pralle, Abe
