@@ -52,6 +52,13 @@ Class definitions can have sections defining both `METHODS` and `GLOBAL METHODS`
           # Method template "overload" that will be used for calls to 'name<<String,Int32>>'
           # instead of the default template definition.
 
+        method to->Type
+          # Conversion method. Called for e.g. 'obj->Type' or 'this->Type'.
+          return this_converted_to_type
+
+        method to->Type(args)
+          # Conversion method with args. E.g. 'obj->Type(args)'.
+
 If a parameter doesn't give a `:Type` and it's not a `&default_parameter` ([Named Argument](Named-Arguments)) then it is an *auto-store parameter*. A property of the same name must exist and the parameter value is automatically stored in the property at the beginning of the method.
 
 For example, this pattern is common in object-oriented languages:
