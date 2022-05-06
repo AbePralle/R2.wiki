@@ -29,9 +29,9 @@
 
     forEach (category in Name.categories)
       println "$ x:$ y:$ z:$"(category,category.x,category.y,category.z)
-      # ALPHA 1.1 -1 0
-      # BETA 2.2 -1 1
-      # GAMMA 3.3 3 0
+      # ALPHA x:1.1 y:-1 z:0
+      # BETA x:2.2 y:-1 z:1
+      # GAMMA x:3.3 y:3 z:0
     endForEach
 
 # Description
