@@ -27,6 +27,7 @@
           endWhich
     endEnum
 
+    println Name.ALPHA->Int32  # 1
     forEach (category in Name.categories)
       println "$ x:$ y:$ z:$"(category,category.x,category.y,category.z)
       # ALPHA x:1.1 y:-1 z:0
