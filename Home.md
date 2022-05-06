@@ -22,6 +22,7 @@ Link | Description
 [augment](Augments) | Augments can modify classes outside of their original definitions. This can be used for separation of concerns or to patch a class definition.
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
+[CATEGORIES](Enums)               | The default class section for an `enum`.
 [Character](Primitives#Character) | Unsigned 32-bit value designed to hold Unicode characters.
 [class](Classes)                  | Define a new datatype as a standard *object class* or a pass-by-value *compound class*.
 [[Comments]]   | `# single-line`, `#{...multi-line...}#`, `----...HR comment...`, `====...HR comment...`.
@@ -29,6 +30,7 @@ Link | Description
 [[contingent]] | `contingent` control structure (`contingent`/`necessary`/`sufficient`/`escapeContingent`/`satisfied`/`unsatisfied`/`endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
 [[$define]]    | Define an identifier as an arbitrary expression.
+[enum](Enums)  | Create an enumerated type.
 [escapeBlock escapeContingent escapeForEach escapeIf escapeLoop escapeTry escapeWhile](Escape-Commands) | Escape commands analogous to `break` in C-family languages.
 [essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
