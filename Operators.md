@@ -40,9 +40,9 @@ Operator | Description
 `\|`     | Bitwise Or
 `~`      | Bitwise Xor (Bitwise Exclusive Or)
 `!`      | Bitwise Complement (AKA Bitwise Not; unary operator; `!0` &rarr; `-1`)
-`:<<:`   | Left Bit Shift
-`:>>:`   | Right Bit Shift with Zero Fill
-`:>>>:`  | Right Bit Shift with Sign Extend
+`:<<:`   | Bit Shift Left
+`:>>:`   | Bit Shift Right with Zero Fill
+`:>>>:`  | Bit Shift Right with Sign Extend
 
 # Comparison Operators
 
