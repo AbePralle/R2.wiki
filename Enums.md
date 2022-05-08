@@ -12,6 +12,7 @@
     println Name.ALPHA->Int32  # 0
     println Name.ALPHA->String # ALPHA
     println Name.categories    # [ALPHA,BETA,GAMMA]
+    println Name.ALPHA == Name("ALPHA")  # true
 
     enum Name( x:Real64, y=-1:Int32 )
       CATEGORIES
