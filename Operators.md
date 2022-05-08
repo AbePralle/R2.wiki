@@ -122,11 +122,11 @@ Operator     | Description
 
 # Operator Precedence
 
-The operators below are listed from lowest to highest precedence.
+- The operators below are listed from lowest to highest precedence.
+- Assignment operators (`=`, `+=`, ...) do not result in a value, cannot be nested in a larger expression, and are not listed here.
 
 Operator | Description
 ---------|-------------------------
-`=`<br> `+=` `-=`<br> `*=` `/=` `%=` `^=`<br> `&=` `\|=` `~=`<br> `:<<:=` `:>>:=` `:>>>:=`<br> `.=` | Assignment
 `xor`    | Logical Exclusive Or
 `or`     | Logical Or
 `and`    | Logical And
@@ -135,8 +135,8 @@ Operator | Description
 `~`      | Bitwise Xor (Bitwise Exclusive Or)
 `\|`     | Bitwise Or
 `&`      | Bitwise And
-`:<<:` `:>>:` `:>>>:` | Bit Shifts
 `+` `-`  | Add and Subtract
+`:<<:` `:>>:` `:>>>:` | Bit Shifts (note that Rogue bit shifts have higher precedence than Add & Subtract, unlike C-family languages)
 `*` `/` `%` | Multiply, Divide, and Mod
 `^`         | Power
 `!` `not` `-` `++` `--` | Bitwise Complement, Logical Not, Negate, Pre-increment, Pre-decrement (unary prefix operators)
