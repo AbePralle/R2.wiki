@@ -55,8 +55,8 @@ Marker         | nativeC Replacement | Description
 $this          | THIS                | Object self-reference.
 $property_name | THIS->property_name | Native property name.
 $local_name    | local_name_3        | Native local name.
-$<<var_name>>  | RogueTypeName       | Evaluates to the C type name of the specified variable
-$<<TypeName>>  | RogueTypeName       | Evaluates to the C type name of the specified Rogue type
+$\<\<var_name\>\>  | RogueTypeName       | Evaluates to the C type name of the specified variable
+$\<\<TypeName\>\>  | RogueTypeName       | Evaluates to the C type name of the specified Rogue type
 
 ## native
 
