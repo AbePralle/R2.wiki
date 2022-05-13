@@ -46,7 +46,7 @@ A `NATIVE` class section allows native code to be defined.
 
 *Inline native* commands can be used to create native properties, statements, and expressions. In this way Rogue code can easily interoperate with C code.
 
-Content strings can be expressed using any of the alternative [[String]] notations: `"double-quoted"`, `'single quote'`, `''two quote''`, and `@|verbatim`.
+Content strings can be expressed using any of the various [[String]] notations: `"double-quoted"`, `'single quote'`, `''two quote''`, and `@|verbatim`.
 
 The following markers (or escape sequences) can be used in inline native code.
 
@@ -55,6 +55,8 @@ Marker         | nativeC Replacement | Description
 $this          | THIS                | Object self-reference.
 $property_name | THIS->property_name | Native property name.
 $local_name    | local_name_3        | Native local name.
+$<<var_name>>  | RogueTypeName       | Evaluates to the C type name of the specified variable
+$<<TypeName>>  | RogueTypeName       | Evaluates to the C type name of the specified Rogue type
 
 ## native
 
