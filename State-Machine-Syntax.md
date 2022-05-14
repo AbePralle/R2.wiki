@@ -20,5 +20,9 @@
             ...
     endClass
 
+    local obj = AnyClass()
+    obj.SOME_SIGNAL
+    ...
+
 # Description
 Here's a blog describing Rogue's State Machine Syntax: https://programbling.com/state-machine-syntax-in-rogue/
