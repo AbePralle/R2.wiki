@@ -71,7 +71,7 @@ Link | Description
 [roguec](RogueC)    | The Rogue compiler.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [satisfied](contingent) | A `contingent` clause executed when a contingent has a `sufficient` condition or if all contingent statements execute with all `necessary` conditions evaluating to `true`.
-[singleton](Classes#Attributes) | Allows the type name to be used as a reference to a singleton object of that type.
+[singleton](Classes#Singletons) | Allows the type name to be used as a reference to a singleton object of that type.
 [STATES](State-Machine-Syntax) | Begins a class section of state machine syntax.
 [[String]]     | Built-in variable type for storing text.
 [sufficient](contingent) | Conditional control change for the enclosing `contingent`.
