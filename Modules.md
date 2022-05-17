@@ -60,7 +60,7 @@ A `uses Path/ModuleName` directive causes two things to happen:
 1. An `$include Path/ModuleName` directive is implicitly issued. Any `::` submodule separators are converted to `/` for the purposes of the `$include`.
 2. The prefix `ModuleName` is added to the current module's list of used modules that allows `ModuleName` classes and routines to be found without having to write the `ModuleName::` prefix.
 
-The `[export]` attribute means that when another module `uses` the current module, it also implicitly `uses` any exported modules that the current module uses.
+The `[export]` attribute means that when another module `uses` the current module, it also implicitly `uses` any exported modules that the current module `uses`.
 
 The `[noInclude]` attribute prevents Rogue from `$include`ing any files when a `uses` command is issued.
 
