@@ -132,11 +132,7 @@
     println pet instanceOf Pet  # true
     println pet instanceOf Dog  # false
 
-## Attributes
-
-    class PetManager [essential singleton]
-      ...
-    PetManager.add( Cat("Fluffy") )
+# Attributes
     
 Attribute | Description
 ----------|------------
@@ -145,7 +141,39 @@ aspect    | Class defines an *aspect* instead of a regular object. An aspect is 
 compound  | Class is a compound (pass-by-value) type.
 essential | An *essential* class is included in the compiled output even if it is unused, normally because linked code will call methods of the essential class. Furthermore essential singletons are initialized when the program launches instead of waiting until the singleton is first referenced.
 primitive | Designates this class as a primitive type. This is for internal use only; new primitive types cannot be added without modifying the RogueC compiler.
-singleton | Automatically creates a global singleton reference for an object of this class. When the reference is first read, an object of this class is created (if necessary) and assigned to the reference. Singletons can be reassigned to be any extended class object; they can also be assigned `null`.
+singleton | Automatically creates a global singleton reference for an object of this class. When the reference is first accessed, an object of this class is created (if necessary) and assigned to the reference. Singletons can be reassigned to be any extended class object; they can also be assigned `null`.
+
+# Singletons
+
+    class XYZ [singleton]
+      GLOBAL METHODS
+        method on_singleton_change( old_singleton:XYZ, new_singleton:XYZ )
+          # No actions are required here but this is an opportunity to make any
+          # incidental changes that may be required. Either reference may be null.
+
+      METHODS
+        method init
+          # Automatically called when the singleton is initialized.
+
+        method alpha
+          ...
+    endClass
+
+    XYZ.alpha   # XYZ singleton initialized.
+    XYZ.beta    # Same singleton object used.
+    XYZ = XYZ() # A different object will be used as the XYZ singleton.
+
+When an object class has the `[singleton]` attribute (`class XYZ [singleton]`), the name of the class can be used as a reference to a singleton object - a globally available single instance of the class.
+
+When a singleton is first referenced (`XYZ.alpha = 5`), the singleton object is created. An `init()` constructor will be called if defined. Note that a constructor with default args (`init(n=10:Int32)`) won't work as the singleton constructor.
+
+If a class is an `[essential singleton]` then the singleton will be automatically instantiated at the beginning of the program rather than waiting for the first access.
+
+Singletons can be reassigned to be different objects if desired: `XYZ = XYZ()`.
+
+If a class defines a global method `on_singleton_change(old_singleton:Type,new_singleton:Type)`, that method is called any time the singleton reference changes. Note that the old and/or the new reference parameter can be `null`.
+
+
 
 # `GLOBAL PROPERTIES`
 
