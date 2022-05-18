@@ -75,7 +75,7 @@ Link | Description
 [STATES](State-Machine-Syntax) | Begins a class section of state machine syntax.
 [[String]]     | Built-in variable type for storing text.
 [sufficient](contingent) | Conditional control change for the enclosing `contingent`.
-[[ThisType]] | A special type name that resolves to the current type context.
+ThisType | A special type name that resolves to the current type context.
 [[throw]]      | Throws an exception that can be handled with a `try/catch` further up the call stack.
 [try/catch](Try-Catch) | Exception handling.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
