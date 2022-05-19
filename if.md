@@ -1,4 +1,6 @@
-# Syntax
+# Standard If
+
+## Syntax
 
     if (condition) single; line; statements
 
@@ -21,6 +23,17 @@
       multi-line-statements
     endIf
 
-# Description
+## Description
 
 Any given `if` statement must consist of all single-line or all multi-line alternatives. They cannot be mixed & matched.
+
+# If-Local
+
+## Syntax
+    if local x = standard_or_optional_expression
+      # This 'if' body executes if x is standard and non-zero/non-null or is optional and exists.
+    endIf
+
+## Description
+- Similar to `if-let` in Swift.
+- If-Local cannot have an `elseIf` or `else` clause.
