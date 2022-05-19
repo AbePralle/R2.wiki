@@ -39,7 +39,8 @@ Link | Description
 [Functors](Methods) | Convenience syntax that allows objects to be used like functions. If a class defines a `method call(...)`, then writing `obj(...)` translates into `obj.call(...)`. 
 [GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section that defines global methods (AKA static methods).
 [GLOBAL PROPERTIES](Classes#GLOBAL-PROPERTIES) | Begins a class section that defines global properties (AKA static properties).
-[if/elseIf/else/endIf](if) | Standard conditional control structure. 
+[if/elseIf/else/endIf](if) | Standard conditional control structure.
+[if-local](if#If-Local)    | Similar to Swift's `if-let`.
 [[$include]]   | Includes the specified file as part of the project.
 [instanceOf](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [isCompound](Operators#Type-Evaluation-Operators) | Type evaluation operator.
