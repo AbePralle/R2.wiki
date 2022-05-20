@@ -122,9 +122,13 @@ Global methods (AKA *class methods* or *static methods*) are called at the class
 
 # Attributes
 
-Attribute | Description
-----------|------------
-abstract  | Methods only (not global methods or routines). Declares an undefined method that can be called on a reference of the current class type but must be defined in an extended class. Classes declaring an `[abstract]` method must themselves be declared `[abstract]` and cannot be instantiated - only non-abstract extended classes can be instantiated.
-append    | Aspect methods only. When an aspect is incorporated into a class, the `[append]` attribute causes an aspect method to be merged in at the end of the class's definition of the same method.
-fallback  | If this method (e.g. `x()` or `set_x(...)`) is a getter or setter for a property of the same name (`x`), the property will be accessed directly when possible without going through the access method.
-insert    | Aspect methods only. When an aspect is incorporated into a class, the `[insert]` attribute causes an aspect method to be merged in at the beginning of the class's definition of the same method.
+Attribute  | Description
+-----------|------------
+abstract   | Methods only (not global methods or routines). Declares an undefined method that can be called on a reference of the current class type but must be defined in an extended class. Classes declaring an `[abstract]` method must themselves be declared `[abstract]` and cannot be instantiated - only non-abstract extended classes can be instantiated.
+api        | Has the same effect as `[essential]` as a method attribute (but has differences as a class attribute).
+append     | Aspect methods only. When an aspect is incorporated into a class, the `[append]` attribute causes an aspect method to be merged in at the end of the class's definition of the same method.
+essential  | An [essential] method will be kept in the transpiled C output even if it is unused. Note that [essential] object methods will not be kept if the class itself is unused; mark the class `[essential]` or `[api]` to prevent that.
+fallback   | If this method (e.g. `x()` or `set_x(...)`) is a getter or setter for a property of the same name (`x`), the property will be accessed directly when possible without going through the access method.
+insert     | Aspect methods only. When an aspect is incorporated into a class, the `[insert]` attribute causes an aspect method to be merged in at the beginning of the class's definition of the same method.
+mutating   | Compound methods marked `[mutating]` can change compound properties. The tradeoff is that mutating calls must be made directly on existing properties and local variables and cannot be made on the intermediate result of a call or expression.
+propagated | Propagated methods are not inherited but are rather re-applied in each extended class as if they had been overridden with the same definition. This is useful when calls rely on the type of `this` object, as with a double dispatch mechanism.
