@@ -18,6 +18,9 @@ Link | Description
 `@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
 [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
+\[abstract\]    | `[abstract]` classes cannot be instantiated, but they can be extended and they can be used as object reference types. `[abstract]` methods have a signature (specification) but no statements (definition). They must be overridden in an extended class or else the extended class must also be `[abstract]`. Classes containing `[abstract]` methods must in turn be declared `[abstract]`.
+\[append\]    | [[Aspects]] and [[Augments]] can mark methods as `[append]`, which merges them with any existing method in the target class.
+[\[api\]](Classes#Attributes) | A [module](Modules) marked `[api]` ensures unused classes and all of their methods are part of the transpiled C output. When used on a class, ensures the class and all methods are part of the transpiled C output. When used on a method, ensures the method is - again - part of the transpiled C output.
 [aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions.
 [augment](Augments) | Augments can modify classes outside of their original definitions. This can be used for separation of concerns or to patch a class definition.
 [[block]] | An independently-scoped block of code.
@@ -32,7 +35,8 @@ Link | Description
 [[$define]]    | Define an identifier as an arbitrary expression.
 [enum](Enums)  | Create an enumerated type.
 [escapeBlock escapeContingent escapeForEach escapeIf escapeLoop escapeTry escapeWhile](Escape-Commands) | Escape commands analogous to `break` in C-family languages.
-[essential](Classes#Attributes) | Ensures unused classes are part of the compiled output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
+[\[essential\]](Classes#Attributes) | A [module](Modules) marked `[api]` ensures unused classes and all of their methods are part of the transpiled C output. When used on a class, ensures the class and all methods are part of the transpiled C output. When used on a method, ensures the method is - again - part of the transpiled C output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
+[\[export\]](Modules#uses) | A `uses` attribute which specifies that a module used by this module is also automatically used by any other modules that use this module.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
 [Function](Functions) | Defines a function type.
 [function](Functions) | Defines a function.
@@ -43,6 +47,7 @@ Link | Description
 [if-local](if#If-Local)    | Similar to Swift's `if-let`.
 [[$include]]   | Includes the specified file as part of the project.
 [instanceOf](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+\[insert\]    | [[Aspects]] and [[Augments]] can mark methods as `[insert]`, which merges them with any existing method in the target class.
 [isCompound](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [isPrimitive](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [isReference](Operators#Type-Evaluation-Operators) | Type evaluation operator.
@@ -54,6 +59,7 @@ Link | Description
 [loop/loop(n)/endLoop](loop)  | Simple loop structure for infinite loops and fixed count loops.
 [METHODS](Methods#METHODS) | Begins a [class](Classes#Methods) section containing object methods.
 [module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
+[mutating](Methods#Attributes) | Allows a compound method to alter properties of `this` compound.
 [NATIVE](Native-Code#NATIVE)  | Begins a native code [class](Classes#NATIVE) section.
 [native](Native-Code#nativeC)| Specifies a native property belonging to a class.
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
@@ -65,6 +71,7 @@ Link | Description
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
+[\[propagated\]](Methods#Attributes) | A `[propagated]` method is treated as an override in extended classes instead of being inherited, which affects the types of `this` and `ThisType`.
 [[PROPERTIES]] | A [class](Classes#Properties) section that declares object properties (instance variables/member variables).
 [Real32](Primitives#Real32) | 32-bit real number (float).
 [Real64](Primitives#Real64) | 64-bit real number (double).
