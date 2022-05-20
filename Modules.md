@@ -2,10 +2,9 @@
 
 ## Syntax
 
-    module
-    module ModuleName
-    module ModuleName::SubModule
-    module ModuleName::SubModule::SubSubModule [etc.]
+    module [attributes]
+    module ModuleName [attributes]
+    module ModuleName::SubModule [attributes]
 
 ## Description
 
@@ -45,6 +44,13 @@ If you're defining a module called `Alpha`, the recommended approach is to have 
 
     $include Alpha/X
     $include Alpha/Y
+
+## Attributes
+
+Attribute | Description
+----------|---------------------------
+api       | Every class in the module is marked `[api]`, which declares the class and all methods to be `[essential]` (immune to culling for being unused).
+essential | Every class in the module is marked `[essential]`, which keeps the class from being culled for being unused.
 
 # `uses`
 
