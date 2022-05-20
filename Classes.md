@@ -137,6 +137,7 @@
 Attribute | Description
 ----------|------------
 abstract  | Class cannot be instantiated directly. Only extended classes can be instantiated. A class is most often `[abstract]` when it contains `[abstract]` methods.
+api       | An `[api]` class is implicitly `[essential]` and in addition it marks all of its methods `[essential]` as well.
 aspect    | Class defines an *aspect* instead of a regular object. An aspect is like a Java *interface* with properties and method definitions; class elements are "copy-pasted" into an extended class when it *incorporates* that aspect. See [[Aspects]].
 compound  | Class is a compound (pass-by-value) type.
 essential | An *essential* class is included in the compiled output even if it is unused, normally because linked code will call methods of the essential class. Furthermore essential singletons are initialized when the program launches instead of waiting until the singleton is first referenced.
