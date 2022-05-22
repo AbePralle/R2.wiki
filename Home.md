@@ -10,6 +10,7 @@ Link | Description
 `.[...]`                                | [Context Block Operator](Operators#Context-Block-Operator)
 `->` `->(as Type)`                        | [Conversion Operators](Operators#Conversion-Operators)
 `(...)`                                   | [Expression Grouping Operator](Operators#Expression-Grouping-Operator)
+`(value1,value2...)` `(name1:value1,...)` | [Tuple Creation](Tuples)
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
 `and` `or` `xor` `not` `?`                | [Logical Operators](Operators#Logical-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
@@ -87,6 +88,7 @@ Link | Description
 ThisType | A special type name that resolves to the current type context.
 [[throw]]      | Throws an exception that can be handled with a `try/catch` further up the call stack.
 [try/catch](Try-Catch) | Exception handling.
+[[Tuples]] | Ad-hoc compounds that can group multiple values without explicitly defining a class.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
 [[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
