@@ -83,6 +83,7 @@ Link | Description
 [satisfied](contingent) | A `contingent` clause executed when a contingent has a `sufficient` condition or if all contingent statements execute with all `necessary` conditions evaluating to `true`.
 [singleton](Classes#Singletons) | Allows the type name to be used as a reference to a singleton object of that type.
 [STATES](State-Machine-Syntax) | Begins a class section of state machine syntax.
+[$string(...)]($string) | Meta-directive that concatenates and converts one or more tokens into a literal string token.
 [[String]]     | Built-in variable type for storing text.
 [sufficient](contingent) | Conditional control change for the enclosing `contingent`.
 [[temporarily]]          | Temporarily reassigns an existing value within the scope of this control structure.
