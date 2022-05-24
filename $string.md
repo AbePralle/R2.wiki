@@ -9,4 +9,5 @@ Meta-directive that concatenates and converts one or more tokens into a literal 
 # Example
 
     local abcd = 394
-    println "The value of $ is $."($string(abcd),abcd)
+    println "The value of '$' is $."($string(abcd),abcd)
+    # The value of 'abcd' is 394.
