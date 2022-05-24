@@ -4,7 +4,7 @@
 
 # Description
 
-Meta-command that concatenates and converts one or more tokens into a single identifier token. Most often useful in conjunction with [macros](Macros).
+Meta-command that concatenates and converts one or more tokens into a single identifier token. Most often useful in conjunction with [macros](Defines-and-Macros#Macros).
 
 # Examples
 
