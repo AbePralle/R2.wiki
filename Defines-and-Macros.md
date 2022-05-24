@@ -19,3 +19,30 @@ Defines are applied recursively.
 
 # Macros
 
+## Syntax
+    $macro SINGLE_LINE_MACRO(placeholder1,...) expression_using(placeholder1,etc)
+
+    $macro MULTI_LINE_MACRO(placeholders,...)
+      statements
+      ...
+    $endMacro
+
+## Description
+Similar to C macros, Rogue macros allow a block of code to be templated with placeholder parameters. A function-style call to a macro replaces  the placeholders with the call arguments and then substitutes the entire call with the specialized code.
+
+Unlike C, multiple macros can be defined with the same name but different parameter counts.
+
+Macros and Defines are applied recursively.
+
+## Example
+
+    $macro SWAP(a,b)
+      block temp = a
+        a = b
+        b = temp
+      endBlock
+    $endMacro
+
+    local x=3, y=4
+    SWAP(a,b)
+    println "x:$, y:$"(x,y)  # x:4, y:3
