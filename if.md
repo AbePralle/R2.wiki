@@ -32,8 +32,11 @@ Any given `if` statement must consist of all single-line or all multi-line alter
 ## Syntax
     if local x = standard_or_optional_expression
       # This 'if' body executes if x is standard and non-zero/non-null or is optional and exists.
+    elseIf local x = another_standard_or_optional_expression
+      ...
+    else
+      ...
     endIf
 
 ## Description
 - Similar to `if-let` in Swift.
-- If-Local cannot have an `elseIf` or `else` clause.
