@@ -116,9 +116,9 @@ Operator     | Description
 -------------|-------------------------
 `instanceOf` | `a instanceOf T` returns true if object or type `a` is type `T` or is a direct or indirect subclass of type `T`.
 `isType`     | `a isType T` returns true if object or type `a` is exactly type `T`. This is useful for evaluating template parameters and defined constants for code branching purposes.
-`isCompound` | `a isCompound` evaluates to `true` if variable or type `a` is a compound type.
-`isPrimitive` | `a isPrimitive` evaluates to `true` if variable or type `a` is a primitive type.
-`isReference` | `a isReference` evaluates to `true` if variable or type `a` is a reference type (object or aspect).
+`isCompound` | `isCompound(a)` evaluates to `true` if variable or type `a` is a compound type.
+`isPrimitive` | `isPrimitive(a)` evaluates to `true` if variable or type `a` is a primitive type.
+`isReference` | `isReference(a)` evaluates to `true` if variable or type `a` is a reference type (object or aspect).
 
 # Operator Precedence
 
@@ -131,7 +131,7 @@ Operator | Description
 `or`     | Logical Or
 `and`    | Logical And
 `==` `!=` `<` `<=` `>` `>=` | Comparison
-`is` `is not` `instanceOf` `isType` `isCompound` `isPrimitive` `isReference` | Reference Comparison and Type Evaluation
+`is` `is not` `instanceOf` `isType` | Reference Comparison and Type Evaluation
 `~`      | Bitwise Xor (Bitwise Exclusive Or)
 `\|`     | Bitwise Or
 `&`      | Bitwise And
