@@ -68,6 +68,7 @@ Link | Description
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
 [nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file.
 [necessary](contingent) | Conditional control change for the enclosing `contingent`.
+[new<<expression>>(args)](new) | Templated operator that uses the type of the template expression to create a new object.
 [[nextIteration]] | Proceeds to the next iteration of the current loop, skipping any remaining statements in the current iteration. Analogous to `continue` in C-family languages.
 [null](Objects-and-References#Literal-Null) | A null object reference.
 [[Operator Methods]] | Methods that allow math operators (`+`, `-`, etc.) to be used with objects and compounds.
