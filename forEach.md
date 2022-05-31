@@ -44,6 +44,7 @@ Writing `varname=collection` (e.g. `writer=list.rewriter`) allows a local refere
     low..high
     low..<limit
     high downTo low
+    high..>low
 
 ### Collection Classes
 
