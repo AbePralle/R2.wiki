@@ -34,6 +34,7 @@ Link | Description
 [[contingent]] | `contingent` control structure (`contingent`/`necessary`/`sufficient`/`escapeContingent`/`satisfied`/`unsatisfied`/`endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
 [$define](Defines-and-Macros#Defines) | Define an identifier as an arbitrary expression.
+[ensure\<\<variable\>\>(args)](ensure) | A templated command that creates and assigns a new object if the given reference variable is null or zero.
 [enum](Enums)  | Create an enumerated type.
 [escapeBlock escapeContingent escapeForEach escapeIf escapeLoop escapeTry escapeWhile](Escape-Commands) | Escape commands analogous to `break` in C-family languages.
 [\[essential\]](Classes#Attributes) | A [module](Modules) marked `[api]` ensures unused classes and all of their methods are part of the transpiled C output. When used on a class, ensures the class and all methods are part of the transpiled C output. When used on a method, ensures the method is - again - part of the transpiled C output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
