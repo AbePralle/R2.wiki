@@ -83,16 +83,14 @@ A **collection** in Rogue `forEach` terms is any object that provides one of the
 
 forEach Collection Protocol    | Interface
 -------------------------------|----------
-Iterator                       | `iterator()->Collection` (except built-in lists)
-Reader                         | `reader()->Collection` (except built-in lists)
 Random Access At               | `count:Int32` or `count()->Int32`, `at(index:Int32)->DataType`
 Random Access Get              | `count:Int32` or `count()->Int32`, `get(index:Int32)->DataType`
 Sequential Access Read-Another | `read_another()->DataType?`
 Sequential Access Has-Another  | `has_another:Logical` or `has_another()->Logical`, `read()->DataType`
+Iterator                       | `iterator()->Collection`
+Reader                         | `reader()->Collection`
 
 If the collection object implements the Iterator Protocol then the datatype returned by the iterator must in turn implement a Random Access or Sequential Access Collection Protocol; same with the Reader Protocol.
-
-When iterating over built-in lists such as `Int32[]`, `forEach` automatically uses the `count/get` variant because it is more efficient than an iterator. Many other collection types, such as `Table`, have better performance using iterators instead of random access.
 
 By convention Rogue implements *iterators* as more efficient but more limited compounds and *readers* as less efficient but more versatile objects.
 
