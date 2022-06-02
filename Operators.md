@@ -114,7 +114,7 @@ Operator | Description
 
 Operator | Description
 ---------|-------------------------
-`context//name` | `table//key` is shorthand for `table["key"]`. `table//key = value` is shorthand for `table["key"] = value`.
+`//`     | `table//key` is shorthand for `table["key"]`. `table//key = value` is shorthand for `table["key"] = value`.
 
 # Type Evaluation Operators
 
