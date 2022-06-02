@@ -26,7 +26,7 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
       commands
     endFunction
 
-    # Single-line generic function.
+    # Single-line generic function (must be used as an arg)
     (param1,param2) => single; line; commands
 
     # Specialized function with value capture.
@@ -34,6 +34,14 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
 
     # Generic function with value capture.
     (params...) with (values) => ...
+
+    # Implicit Single Arg Function (turns expression into a generic function)
+    $.name == "Alpha"
+      # Equivalent to: (arg) => arg.name == "Alpha"
+
+    # Implicit Multi-Arg Function (turns expression into generic function)
+    $1 < $2
+      # Equivalent to: (arg1,arg2) => arg1 < arg2
 
 ## Description
 - Functions can be defined on the fly as part of larger expressions.
