@@ -110,6 +110,12 @@ Operator | Description
 `++`     | Increment (`++a` is Pre-increment; `a++` is Post-increment)
 `--`     | Decrement (`--a` is Pre-decrement; `a--` is Post-decrement)
 
+# String-Indexed Access Operator
+
+Operator | Description
+---------|-------------------------
+`context//name` | `table//key` is shorthand for `table["key"]`. `table//key = value` is shorthand for `table["key"] = value`.
+
 # Type Evaluation Operators
 
 Operator     | Description
@@ -141,5 +147,5 @@ Operator | Description
 `^`         | Power
 `!` `not` `-` `++` `--` | Bitwise Complement, Logical Not, Negate, Pre-increment, Pre-decrement (unary prefix operators)
 `++` `--` `?`  | Post-increment, Post-decrement, Logicalize (unary postfix operators)
-`.` `.[...]` `[...]` `->` `->(as Type)` | Access, Context Block, Indexed Access, Convert, Cast-As
+`.` `.[...]` `[...]` `//` `->` `->(as Type)` | Access, Context Block, Indexed Access, String-Indexed Access, Convert, Cast-As
 `(...)`      | Expression Grouping
