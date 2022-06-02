@@ -57,6 +57,7 @@ Link | Description
 [isType](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
+[[Lists]] | Rogue uses mutable arrays called Lists (AKA array-lists).
 [[local]] | Declares local variables.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
 [loop/loop(n)/endLoop](loop)  | Simple loop structure for infinite loops and fixed count loops.
@@ -90,6 +91,7 @@ Link | Description
 [$string(...)]($string) | Meta-directive that concatenates and converts one or more tokens into a literal string token.
 [[String]]     | Built-in variable type for storing text.
 [sufficient](contingent) | Conditional control change for the enclosing `contingent`.
+[[Tables]] | Rogue uses Tables to implement key-value collections (AKA dictionaries or maps).
 [[temporarily]]          | Temporarily reassigns an existing value within the scope of this control structure.
 ThisType | A special type name that resolves to the current type context.
 [[throw]]      | Throws an exception that can be handled with a `try/catch` further up the call stack.
