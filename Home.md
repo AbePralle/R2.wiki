@@ -12,6 +12,7 @@ Link | Description
 `(...)`                                   | [Expression Grouping Operator](Operators#Expression-Grouping-Operator)
 `(value1,value2...)` `(name1:value1,...)` | [Tuple Creation](Tuples)
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
+`//`                                      | [String-Indexed Access Operator](Operators#String-Indexed-Access-Operator)
 `and` `or` `xor` `not` `?`                | [Logical Operators](Operators#Logical-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
