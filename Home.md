@@ -93,6 +93,7 @@ Link | Description
 [[String]]     | Built-in variable type for storing text.
 [sufficient](contingent) | Conditional control change for the enclosing `contingent`.
 [[Tables]] | Rogue uses Tables to implement key-value collections (AKA dictionaries or maps).
+[$target(...)]($target)  | Compile-time check to determine if a particular compile target has been specified.
 [[temporarily]]          | Temporarily reassigns an existing value within the scope of this control structure.
 ThisType | A special type name that resolves to the current type context.
 [[throw]]      | Throws an exception that can be handled with a `try/catch` further up the call stack.
