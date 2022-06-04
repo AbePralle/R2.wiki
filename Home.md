@@ -97,6 +97,7 @@ Link | Description
 [[temporarily]]          | Temporarily reassigns an existing value within the scope of this control structure.
 ThisType | A special type name that resolves to the current type context.
 [[throw]]      | Throws an exception that can be handled with a `try/catch` further up the call stack.
+[[trace]]      | Print debug info.
 [try/catch](Try-Catch) | Exception handling.
 [[Tuples]] | Ad-hoc compounds that can group multiple values without explicitly defining a class.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
