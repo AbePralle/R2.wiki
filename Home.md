@@ -79,6 +79,7 @@ Link | Description
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
+[[prior]]      | Calls the overridden version of a method. Known as `super` in some languages.
 [\[propagated\]](Methods#Attributes) | A `[propagated]` method is treated as an override in extended classes instead of being inherited, which affects the types of `this` and `ThisType`.
 [[PROPERTIES]] | A [class](Classes#Properties) section that declares object properties (instance variables/member variables).
 [Real32](Primitives#Real32) | 32-bit real number (float).
