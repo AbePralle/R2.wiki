@@ -60,6 +60,7 @@ Link | Description
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[Lists]] | Rogue uses mutable arrays called Lists (AKA array-lists).
 [[local]] | Declares local variables.
+localize | `localize x` is shorthand for `local x = x`. It's a more elegant way to cache a local copy of a property or method call.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
 [loop/loop(n)/endLoop](loop)  | Simple loop structure for infinite loops and fixed count loops.
 [$macro](Defines-and-Macros#Macros) | Create a function-style macro that replaces its call with a parameterized code block.
