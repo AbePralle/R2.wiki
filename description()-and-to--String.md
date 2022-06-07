@@ -32,6 +32,6 @@ In practice most classes won't define both methods. Default implementations of `
 
 Operator       | Description
 ---------------|--------------------
-%obj           | Invokes `obj.description()` if `obj` is non-null; otherwise evaluates to literal String `"null"`. Can be used on any type: reference, primitive, or compound.
+%obj           | Invokes `obj.description()` if `obj` is non-null; otherwise evaluates to literal String `"null"`. Can be used on any data type: reference, primitive, or compound.
 obj->String    | Calls `to->String` on `obj`. `obj` must be non-null.
 "" + String    | Utilizes the built-in String concatenation mechnaism to call `to->String` on `obj` if `obj` is non-null or else evaluates to literal String `"null"`.
