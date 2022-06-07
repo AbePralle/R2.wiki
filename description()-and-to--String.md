@@ -13,7 +13,7 @@
     println name          # Abe Pralle
     println name->String  # Abe Pralle (crashes if 'name' is null)
     println "" + name     # Abe Pralle (or "null" if 'name' is null)
-    println %name         # Name(Abe,Pralle)
+    println %name         # Name(Abe,Pralle) (or "null")
 
 # Description
 
