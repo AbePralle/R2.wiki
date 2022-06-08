@@ -25,6 +25,7 @@ Link | Description
 [\[api\]](Classes#Attributes) | A [module](Modules) marked `[api]` ensures unused classes and all of their methods are part of the transpiled C output. When used on a class, ensures the class and all methods are part of the transpiled C output. When used on a method, ensures the method is - again - part of the transpiled C output.
 [aspect](Aspects) | Aspects are similar to Java *interfaces* but also allow for property and method definitions.
 [augment](Augments) | Augments can modify classes outside of their original definitions. This can be used for separation of concerns or to patch a class definition.
+[\[bitflags\]](Enums) | An enum with the `[bitflags]` attribute defines its category values as powers of two - `1,2,4,8,...` instead of `0,1,2,3,...`.
 [[block]] | An independently-scoped block of code.
 [Byte](Primitives#Byte)           | Unsigned 8-bit integer (unsigned char).
 [CATEGORIES](Enums)               | The default class section for an `enum`.
