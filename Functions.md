@@ -43,6 +43,9 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
     $1 < $2
       # Equivalent to: (arg1,arg2) => arg1 < arg2
 
+    # Function that calls method `m` (with arbitrary parameters) on object `obj`
+    obj => m
+
 ## Description
 - Functions can be defined on the fly as part of larger expressions.
 - Specialized functions are `instanceOf` the corresponding Function Type. For example, `function(n:Int32)->Int32: return n*2` is `instanceOf` type `Function(Int32)->Int32`.
