@@ -1,6 +1,6 @@
 # Syntax
 
-    enum Name
+    enum Name [attributes]
       ALPHA
       BETA
       GAMMA
@@ -38,3 +38,9 @@
 
 # Description
 Enums are fast and efficient enumerated types. Underneath the hood they are implemented using pass-by-value compounds consisting of a single Int32 value. Any additional properties that are used to define enum categories are implemented as getter methods; they are not stored directly with each enum value.
+
+# Attributes
+
+Attribute    | Description
+-------------|---------------
+\[bitflags\] | Define category values as powers of two - `1, 2, 4, 8, ...` instead of `0, 1, 2, 3, ...`.
