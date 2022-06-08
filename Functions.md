@@ -43,7 +43,7 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
     $1 < $2
       # Equivalent to: (arg1,arg2) => arg1 < arg2
 
-    # Function that calls method `m` (with arbitrary parameters) on object `obj`
+    # Invocation function that calls `obj.m(...)`.
     obj => m
 
 ## Description
