@@ -53,4 +53,4 @@ Enums are fast and efficient enumerated types. Underneath the hood they are impl
 
 Attribute    | Description
 -------------|---------------
-\[bitflags\] | Define category values as powers of two - `1, 2, 4, 8, ...` instead of `0, 1, 2, 3, ...`. A *bitflags* enum also defines bitwise operators `&`, `|`, and `!` as well as access methods `is_x` for each category `X`.
+\[bitflags\] | Define category values as powers of two - `1, 2, 4, 8, ...` instead of `0, 1, 2, 3, ...`. A *bitflags* enum also defines bitwise operators `&`, `\|`, and `!` as well as access methods `is_x` for each category `X`.
