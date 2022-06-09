@@ -36,6 +36,16 @@
       # GAMMA x:3.3 y:3 z:0
     endForEach
 
+    enum Flags [bitflags]
+      ALPHA, BETA, GAMMA
+    endEnum
+
+    local flags = Flags.ALPHA | Flags.GAMMA
+    trace flags.is_alpha  # true
+    trace flags.is_beta   # false
+    flags.is_alpha = false
+    trace flags           # GAMMA
+
 # Description
 Enums are fast and efficient enumerated types. Underneath the hood they are implemented using pass-by-value compounds consisting of a single Int32 value. Any additional properties that are used to define enum categories are implemented as getter methods; they are not stored directly with each enum value.
 
@@ -43,4 +53,4 @@ Enums are fast and efficient enumerated types. Underneath the hood they are impl
 
 Attribute    | Description
 -------------|---------------
-\[bitflags\] | Define category values as powers of two - `1, 2, 4, 8, ...` instead of `0, 1, 2, 3, ...`.
+\[bitflags\] | Define category values as powers of two - `1, 2, 4, 8, ...` instead of `0, 1, 2, 3, ...`. A *bitflags* enum also defines bitwise operators `&`, `|`, and `!` as well as access methods `is_x` for each category `X`.
