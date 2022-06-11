@@ -27,8 +27,19 @@ Defines are applied recursively.
       ...
     $endMacro
 
+    $localMacro SINGLE_LINE_LOCAL_MACRO(...) statements
+
+    $localMacro MULTI_LINE_LOCAL_MACRO(...)
+      statements
+      ...
+    $endLocalMacro
+
 ## Description
 Similar to C macros, Rogue macros allow a block of code to be templated with placeholder parameters. A function-style call to a macro replaces  the placeholders with the call arguments and then substitutes the entire call with the specialized code.
+
+A standard macro (AKA *global macro*) applies to all code in the remainder of the current file as well as all files subsequently included with `$include` or `uses`.
+
+A local macro applies to all code in the remainder of the current file but does not affect other files.
 
 Unlike C, multiple macros can be defined with the same name but different parameter counts.
 
