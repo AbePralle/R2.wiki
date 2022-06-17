@@ -42,7 +42,7 @@ Link | Description
 [escapeBlock escapeContingent escapeForEach escapeIf escapeLoop escapeTry escapeWhile](Escape-Commands) | Escape commands analogous to `break` in C-family languages.
 [\[essential\]](Classes#Attributes) | A [module](Modules) marked `[api]` ensures unused classes and all of their methods are part of the transpiled C output. When used on a class, ensures the class and all methods are part of the transpiled C output. When used on a method, ensures the method is - again - part of the transpiled C output. When used on a `[singleton]`, also ensures the singleton is created on launch instead of waiting until the first access.
 [\[export\]](Modules#uses) | A `uses` attribute which specifies that a module used by this module is also automatically used by any other modules that use this module.
-[faux](PROPERTIES#Attributes) | A property attribute used to create a Rogue-side reflection of a native property.
+[\[faux\]](PROPERTIES#Attributes) | A property attribute used to create a Rogue-side reflection of a native property.
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
 [Function](Functions) | Defines a function type.
 [function](Functions) | Defines a function.
