@@ -56,9 +56,10 @@ Link | Description
 [[$include]]   | Includes the specified file as part of the project.
 [instanceOf](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 \[insert\]    | [[Aspects]] and [[Augments]] can mark methods as `[insert]`, which merges them with any existing method in the target class.
-[isCompound](Operators#Type-Evaluation-Operators) | Type evaluation operator.
-[isPrimitive](Operators#Type-Evaluation-Operators) | Type evaluation operator.
-[isReference](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isCompound\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isEnum\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isPrimitive\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[isReference\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [isType](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
