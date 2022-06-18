@@ -36,6 +36,7 @@ Link | Description
 [[Compounds]]  | Compounds are pass-by-value objects.
 [[contingent]] | `contingent` control structure (`contingent`/`necessary`/`sufficient`/`escapeContingent`/`satisfied`/`unsatisfied`/`endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
+[defaultValue\<\<OfType\>\>](defaultValue) | A templated command that evaluates to the default value of a given type (0/false/null/etc.).
 [$define](Defines-and-Macros#Defines) | Define an identifier as an arbitrary expression.
 [ensure\<\<variable\>\>(args)](ensure) | A templated command that creates and assigns a new object if the given reference variable is null or zero.
 [enum](Enums)  | Create an enumerated type.
