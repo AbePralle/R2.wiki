@@ -83,6 +83,7 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [null](Objects-and-References#Literal-Null) | A null object reference.
 [[Operator Methods]] | Methods that allow math operators (`+`, `-`, etc.) to be used with objects and compounds.
 [[Optional Types]] | Any type name ending with `?` is an optional type.
+[\[preferred\]](Methods#Attributes) | A `[preferred]` method will be chosen among otherwise ambiguous methods when resolving a call.
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
 [[println]]    | Print zero or more expressions to the standard output followed by a newline.
