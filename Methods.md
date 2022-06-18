@@ -131,4 +131,5 @@ essential  | An [essential] method will be kept in the transpiled C output even 
 fallback   | If this method (e.g. `x()` or `set_x(...)`) is a getter or setter for a property of the same name (`x`), the property will be accessed directly when possible without going through the access method.
 insert     | Aspect methods only. When an aspect is incorporated into a class, the `[insert]` attribute causes an aspect method to be merged in at the beginning of the class's definition of the same method.
 mutating   | Compound methods marked `[mutating]` can change compound properties. The tradeoff is that mutating calls must be made directly on existing properties and local variables and cannot be made on the intermediate result of a call or expression.
+preferred  | A `[preferred]` method will be chosen among otherwise ambiguous methods when resolving a call.
 propagated | Propagated methods are not inherited but are rather re-applied in each extended class as if they had been overridden with the same definition. This is useful when calls rely on the type of `this` object, as with a double dispatch mechanism.
