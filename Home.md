@@ -18,6 +18,8 @@ Link | Description
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
 `instanceOf` `isType` `isCompound` `isPrimitive` `isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
+`@[]` | Creates an empty Value list. Convenience syntax for `Value.list()`.
+`@{}` | Creates an empty Value table. Convenience syntax for `Value.table()`.
 `@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
 [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
