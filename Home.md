@@ -110,6 +110,7 @@ ThisType | A special type name that resolves to the current type context.
 [[trace]]      | Print debug info.
 [try/catch](Try-Catch) | Exception handling.
 [[Tuples]] | Ad-hoc compounds that can group multiple values without explicitly defining a class.
+undefined  | A literal of type `Value`, equivalent to `Value()`.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
 [[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
