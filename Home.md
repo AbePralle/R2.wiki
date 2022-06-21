@@ -102,6 +102,7 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [STATES](State-Machine-Syntax) | Begins a class section of state machine syntax.
 [$string(...)]($string) | Meta-directive that concatenates and converts one or more tokens into a literal string token.
 [[String]]     | Built-in variable type for storing text.
+[subclass](Anonymous-Subclasses) | Begins an anonymous subclass definition.
 [sufficient](contingent) | Conditional control change for the enclosing `contingent`.
 [[swapValues]] | `swapValues(a,b)` exchanges the values of variables `a` and `b`.
 [[Tables]] | Rogue uses Tables to implement key-value collections (AKA dictionaries or maps).
