@@ -20,9 +20,9 @@ Link | Description
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
 `@[]` | Creates an empty Value list. Convenience syntax for `Value.list()`.
 `@{}` | Creates an empty Value table. Convenience syntax for `Value.table()`.
-`@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses
+`@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
-[getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
+[`<<TypeName>>`](Introspection#Literal-TypeInfo) | Returns the `TypeInfo` metaclass of the specified type name. Part of Rogue's [[Introspection]] (AKA Reflection) system.
 \[abstract\]    | `[abstract]` classes cannot be instantiated, but they can be extended and they can be used as object reference types. `[abstract]` methods have a signature (specification) but no statements (definition). They must be overridden in an extended class or else the extended class must also be `[abstract]`. Classes containing `[abstract]` methods must in turn be declared `[abstract]`.
 \[append\]    | [[Aspects]] and [[Augments]] can mark methods as `[append]`, which merges them with any existing method in the target class.
 [\[api\]](Classes#Attributes) | A [module](Modules) marked `[api]` ensures unused classes and all of their methods are part of the transpiled C output. When used on a class, ensures the class and all methods are part of the transpiled C output. When used on a method, ensures the method is - again - part of the transpiled C output.
