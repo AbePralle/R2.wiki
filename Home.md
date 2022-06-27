@@ -71,6 +71,7 @@ Link | Description
 localize | `localize x` is shorthand for `local x = x`. It's a more elegant way to cache a local copy of a property or method call.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
 [loop/loop(n)/endLoop](loop)  | Simple loop structure for infinite loops and fixed count loops.
+[$lowercase(...)]($lowercase) | Meta-directive that concatenates and converts one or more tokens into a literal lowercase string token.
 [$macro](Defines-and-Macros#Macros) | Create a function-style macro that replaces its call with a parameterized code block.
 [METHODS](Methods#METHODS) | Begins a [class](Classes#Methods) section containing object methods.
 [module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
@@ -115,6 +116,7 @@ ThisType | A special type name that resolves to the current type context.
 [[Tuples]] | Ad-hoc compounds that can group multiple values without explicitly defining a class.
 undefined  | A literal of type `Value`, equivalent to `Value()`.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
+[$uppercase(...)]($uppercase) | Meta-directive that concatenates and converts one or more tokens into a literal uppercase string token.
 [[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
 [which{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
