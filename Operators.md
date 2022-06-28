@@ -55,11 +55,25 @@ Operator | Description
 `>`      | Greater Than
 `>=`     | Greater Than or Equal To
 
+# Conditional Context Access Operator
+
+Operator | Description
+---------|-------------------------
+`?.`     | Conditional Context Access (`obj?.method` or `obj?.property?.method` etc.).
+
+`alpha?.beta.?xyz(...)` is shorthand for the following:
+
+    local temp1 = alpha
+    if (temp1)
+      local temp2 = temp1.beta
+      if (temp2) temp2.xyz(...)
+    endIf
+
 # Context Access Operator
 
 Operator | Description
 ---------|-------------------------
-`.`      | Access (`obj.property`)
+`.`      | Context Access (`obj.property`).
 
 # Context Block Operator
 
@@ -130,7 +144,8 @@ Operator     | Description
 # Operator Precedence
 
 - The operators below are listed from lowest to highest precedence.
-- Assignment operators (`=`, `+=`, ...) do not result in a value, cannot be nested in a larger expression, and are not listed here.
+- Assignment operators (`=`, `+=`, ...) are statement-level operators, not expression-level operators. They do not result in a value, cannot be nested in a larger expression, and are not listed here.
+- Conditional Context Access (`?.`) is a statement-level operator.
 
 Operator | Description
 ---------|-------------------------
