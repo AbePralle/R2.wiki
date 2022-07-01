@@ -19,8 +19,8 @@ Link | Description
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
 `instanceOf` `isType` `isCompound` `isPrimitive` `isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
-`@[]` | Creates an empty Value list. Convenience syntax for `Value.list()`.
-`@{}` | Creates an empty Value table. Convenience syntax for `Value.table()`.
+`@[...]` | Creates a Value list using the same internal syntax as a JSON array.
+`@{...}` | Creates a Value table using the same internal syntax as a JSON object. With `key:value` pairs, the key can be either a literal string or an identifier (`local person = @{ name:{first:"Abe",last:"Pralle"}, id:1 }`).
 `@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
 [`<<TypeName>>`](Introspection#Literal-TypeInfo) | Returns the `TypeInfo` metaclass of the specified type name. Part of Rogue's [[Introspection]] (AKA Reflection) system.
