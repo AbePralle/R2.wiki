@@ -22,6 +22,14 @@
 
     local result = m(object,args)->Int32  # Cast 'Value' result to specific type if desired
 
+    @trace <<SomeType>>.global_properties # prints a PropertyInfo[] list
+    @trace <<SomeType>>.global_properties//global_property_name.get_value
+    <<SomeType>>.global_properties//global_property_name.set_value( new_value )
+
+    @trace <<SomeType>>.properties # prints a PropertyInfo[] list
+    @trace <<SomeType>>.properties//property_name.get_value( obj )
+    <<SomeType>>.properties//property_name.set_value( obj, new_value )
+
 # Description
 
 - Only classes and methods that are used in the program or are marked `[essential]` are available through introspection at runtime - other classes and methods have been culled.
