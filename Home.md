@@ -53,7 +53,7 @@ Link | Description
 [Functors](Methods) | Convenience syntax that allows objects to be used like functions. If a class defines a `method call(...)`, then writing `obj(...)` translates into `obj.call(...)`. 
 [GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section that defines global methods (AKA static methods).
 [GLOBAL PROPERTIES](Classes#GLOBAL-PROPERTIES) | Begins a class section that defines global properties (AKA static properties).
-[$id(...)]($id) | Meta-directive that concatenates and converts one or more tokens into an "identifier" token.
+[$id(...)]($id) | Meta-command that concatenates and converts one or more tokens into an "identifier" token.
 [if/elseIf/else/endIf](if) | Standard conditional control structure.
 [if-local](if#If-Local)    | Similar to Swift's `if-let`.
 [[$include]]   | Includes the specified file as part of the project.
@@ -72,7 +72,7 @@ Link | Description
 localize | `localize x` is shorthand for `local x = x`. It's a more elegant way to cache a local copy of a property or method call.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
 [loop/loop(n)/endLoop](loop)  | Simple loop structure for infinite loops and fixed count loops.
-[$lowercase(...)]($lowercase) | Meta-directive that concatenates and converts one or more tokens into a literal lowercase string token.
+[$lowercase(...)]($lowercase) | Meta-command that concatenates and converts one or more tokens into a literal lowercase string token.
 [$macro](Defines-and-Macros#Macros) | Create a function-style macro that replaces its call with a parameterized code block.
 [METHODS](Methods#METHODS) | Begins a [class](Classes#Methods) section containing object methods.
 [module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
@@ -101,8 +101,10 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [satisfied](contingent) | A `contingent` clause executed when a contingent has a `sufficient` condition or if all contingent statements execute with all `necessary` conditions evaluating to `true`.
 [singleton](Classes#Singletons) | Allows the type name to be used as a reference to a singleton object of that type.
+[$sourceFilepath](Directives-and-Meta-Commands#$sourceFilepath] | Evaluates to the String filepath of the current source file.
+[$sourceLine](Directives-and-Meta-Commands#$sourceLine] | Evaluates to the Int32 current line number.
 [STATES](State-Machine-Syntax) | Begins a class section of state machine syntax.
-[$string(...)]($string) | Meta-directive that concatenates and converts one or more tokens into a literal string token.
+[$string(...)]($string) | Meta-command that concatenates and converts one or more tokens into a literal string token.
 [[String]]     | Built-in variable type for storing text.
 [subclass](Anonymous-Subclasses) | Begins an anonymous subclass definition.
 [sufficient](contingent) | Conditional control change for the enclosing `contingent`.
@@ -117,7 +119,7 @@ ThisType | A special type name that resolves to the current type context.
 [[Tuples]] | Ad-hoc compounds that can group multiple values without explicitly defining a class.
 undefined  | A literal of type `Value`, equivalent to `Value()`.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
-[$uppercase(...)]($uppercase) | Meta-directive that concatenates and converts one or more tokens into a literal uppercase string token.
+[$uppercase(...)]($uppercase) | Meta-command that concatenates and converts one or more tokens into a literal uppercase string token.
 [[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
 [which{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
