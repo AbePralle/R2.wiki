@@ -96,6 +96,7 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [[PROPERTIES]] | A [class](Classes#Properties) section that declares object properties (instance variables/member variables).
 [Real32](Primitives#Real32) | 32-bit real number (float).
 [Real64](Primitives#Real64) | 64-bit real number (double).
+[$requireRogue](Directives-and-Meta-Commands#$requireRogue) | Specifies the minimum version of Rogue required to compile.
 [return](Routines)  | Terminates execution of the current method or routine, optionally returning a value.
 [roguec](RogueC)    | The Rogue compiler.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
