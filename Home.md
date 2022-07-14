@@ -98,6 +98,7 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [Real64](Primitives#Real64) | 64-bit real number (double).
 [$requireRogue](Directives-and-Meta-Commands#$requireRogue) | Specifies the minimum version of Rogue required to compile.
 [return](Routines)  | Terminates execution of the current method or routine, optionally returning a value.
+[$rogueVersion](Directives-and-Meta-Commands#$rogueVersion) | Evaluates to a string containing the version of Rogue supported by the compiler.
 [roguec](RogueC)    | The Rogue compiler.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [satisfied](contingent) | A `contingent` clause executed when a contingent has a `sufficient` condition or if all contingent statements execute with all `necessary` conditions evaluating to `true`.
