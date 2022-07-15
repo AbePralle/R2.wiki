@@ -102,6 +102,7 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [roguec](RogueC)    | The Rogue compiler.
 [routine](Routines) | A global-scope/module-scope procedure (AKA function).
 [satisfied](contingent) | A `contingent` clause executed when a contingent has a `sufficient` condition or if all contingent statements execute with all `necessary` conditions evaluating to `true`.
+[$setSourceLine](Directives-and-Meta-Commands#$setSourceLine) | Resets the source code line numbering beginning with the following line.
 [singleton](Classes#Singletons) | Allows the type name to be used as a reference to a singleton object of that type.
 [$sourceFilepath](Directives-and-Meta-Commands#$sourceFilepath) | Evaluates to the String filepath of the current source file.
 [$sourceLine](Directives-and-Meta-Commands#$sourceLine) | Evaluates to the Int32 current line number.
