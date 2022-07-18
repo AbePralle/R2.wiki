@@ -119,6 +119,7 @@ ThisType | A special type name that resolves to the current type context.
 [[trace]]      | Print debug info.
 [try/catch](Try-Catch) | Exception handling.
 [[Tuples]] | Ad-hoc compounds that can group multiple values without explicitly defining a class.
+[typeOf\<\<variable\>\>(args)](typeOf) | A templated command that invokes a type access based on the type of an arbitrary expression. 
 undefined  | A literal of type `Value`, equivalent to `Value()`.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
 [$uppercase(...)]($uppercase) | Meta-command that concatenates and converts one or more tokens into a literal uppercase string token.
