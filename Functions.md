@@ -44,7 +44,13 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
       # Equivalent to: (arg1,arg2) => arg1 < arg2
 
     # Callback function that calls `obj.m(...)` when invoked
-    obj => m
+    obj=>m
+
+    # Global method callback
+    SomeType=>m
+
+    # Routine callback
+    Routine=>routine_name  # 'Routine' is literal; not a placeholder
 
 ## Description
 - Functions can be defined on the fly as part of larger expressions.
