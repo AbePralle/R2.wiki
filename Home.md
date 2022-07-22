@@ -71,6 +71,7 @@ Link | Description
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
 [[Lists]] | Rogue uses mutable arrays called Lists (AKA array-lists).
 [[local]] | Declares local variables.
+[$localDefine](Defines-and-Macros#Defines) | A define that is scope-limited to the remainder of the current file.
 [$localMacro](Defines-and-Macros#Macros) | A macro that is scope-limited to the remainder of the current file.
 localize | `localize x` is shorthand for `local x = x`. It's a more elegant way to cache a local copy of a property or method call.
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
