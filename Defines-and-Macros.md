@@ -3,13 +3,19 @@
 ## Syntax
 
     $define IDENTIFIER expression
+    $localDefine IDENTIFIER expression
 
 ## Description
+
+### `$define`
 Similar to C's `#define`.
 
 When one file includes another, all defines in the directly or indirectly-included files are available for use before the original file continues being parsed.
 
 Defines are applied recursively.
+
+### `$localDefine`
+Like `$define`, but scope-limited to the remainder of the current file.
 
 ## Examples
 
