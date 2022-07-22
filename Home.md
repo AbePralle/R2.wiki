@@ -62,6 +62,7 @@ Link | Description
 [instanceOf](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 \[insert\]    | [[Aspects]] and [[Augments]] can mark methods as `[insert]`, which merges them with any existing method in the target class.
 [isCompound\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[$isDefined(...)]($isDefined) | Evaluates to `true` if the specified ID has been `$define`d, or `false` if not.
 [isEnum\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [isPrimitive\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [isReference\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
