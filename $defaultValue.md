@@ -1,10 +1,10 @@
 # Syntax
 
-    defaultValue<<OfType>>
+    $defaultValue<<OfType>>
 
 # Example
 
-    println defaultValue<<Real>>
+    println $defaultValue<<Real>>
     # 0.0
 
 # Description
