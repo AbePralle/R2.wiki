@@ -39,7 +39,7 @@ Link | Description
 [[Compounds]]  | Compounds are pass-by-value objects.
 [[contingent]] | `contingent` control structure (`contingent`/`necessary`/`sufficient`/`escapeContingent`/`satisfied`/`unsatisfied`/`endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
-[defaultValue\<\<OfType\>\>](defaultValue) | A templated command that evaluates to the default value of a given type (0/false/null/etc.).
+[$defaultValue\<\<OfType\>\>]($defaultValue) | A templated command that evaluates to the default value of a given type (0/false/null/etc.).
 [$define](Defines-and-Macros#Defines) | Define an identifier as an arbitrary expression.
 [ensure\<\<variable\>\>(args)](ensure) | A templated command that creates and assigns a new object if the given reference variable is null or zero.
 [enum](Enums)  | Create an enumerated type.
@@ -62,11 +62,11 @@ Link | Description
 [[$include]]   | Includes the specified file as part of the project.
 [instanceOf](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 \[insert\]    | [[Aspects]] and [[Augments]] can mark methods as `[insert]`, which merges them with any existing method in the target class.
-[isCompound\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[$isCompound\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [$isDefined(...)]($isDefined) | Evaluates to `true` if the specified ID has been `$define`d, or `false` if not.
-[isEnum\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
-[isPrimitive\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
-[isReference\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[$isEnum\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[$isPrimitive\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
+[$isReference\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [isType](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 [Int32](Primitives#Int32) | 32-bit integer (int).
 [Int64](Primitives#Int64) | 64-bit integer (long long int).
