@@ -17,7 +17,7 @@ Link | Description
 `and` `or` `xor` `not` `?`                | [Logical Operators](Operators#Logical-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
-`instanceOf` `isType` `isCompound` `isPrimitive` `isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
+`instanceOf` `isType` `$isCompound` `$isPrimitive` `$isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
 `@[...]` | Creates a Value list using the same internal syntax as a JSON array.
 `@{...}` | Creates a Value table using the same internal syntax as a JSON object. With `key:value` pairs, the key can be either a literal string or an identifier (`local person = @{ name:{first:"Abe",last:"Pralle"}, id:1 }`).
