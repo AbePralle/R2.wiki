@@ -12,12 +12,21 @@
 
 ## `forEach-in`
 
+### `forEach-in` With Tables
+    forEach (value in table)
+    forEach (value at key in table)
+
+### `forEach-in` With Non-Table Collections
     forEach (value in collection [from i1] [step size])
     forEach (value at index in collection [from i1] [step size])
     forEach (... in varname=collection [from i1] [step size])
 
 ## `forEach-of`
 
+### `forEach-of` With Tables
+    forEach (key of table)
+
+### `forEach-of` With Non-Table Collections
     forEach (index of collection [from i1] [step size])
     forEach (index of varname=collection [from i1] [step size])
 
